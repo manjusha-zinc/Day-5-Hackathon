@@ -1,0 +1,23 @@
+{
+ "base_url": "http://127.0.0.1:8002",
+ "virtual_users": 100,
+ "requests": 1500,
+ "duration_s": 10.7,
+ "rps": 140.2,
+ "p50_ms": 655.9,
+ "p95_ms": 1023.4,
+ "p99_ms": 2596.1,
+ "error_rate_pct": 0.0,
+ "degraded_responses": 0,
+ "metrics": {
+  "queries": 1500,
+  "p95_ms": 560.64,
+  "cache_hit_ratio": 0.822,
+  "blocked": 0,
+  "avg_token_reduction_pct": 88.9,
+  "avg_faithfulness": 1.0,
+  "errors": 0,
+  "incidents": 1
+ },
+ "PASS": true
+}

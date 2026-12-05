@@ -1,0 +1,7 @@
+# Privacy Governance
+Protected Health Information is governed by HIPAA Privacy Rule.
+Protected Health Information is governed by DISHA.
+HIPAA Privacy Rule requires PHI Redaction.
+DISHA requires PHI Redaction.
+PHI Redaction applies to Clinical Audit Reports.
+Clinical Audit Reports require Minimum Necessary Standard.

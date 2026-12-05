@@ -1,0 +1,60 @@
+# Healthcare Graph RAG — LangGraph + MCP + SRE/RCA/Red Team (PwC Hackathon)
+
+Multi-hop clinical/regulatory Graph RAG over a typed property graph, orchestrated by a cyclic LangGraph `StateGraph`.
+**Status: runs and is tested locally. Azure deployment, k6/JMeter runs and GitHub push have NOT been done** (scripts provided).
+
+## Quick start
+```bash
+pip install -r requirements.txt
+export PYTHONPATH=src
+python -m pytest tests/unit -q                       # 12 tests
+python scripts/run_eval.py                           # KPI report -> reports/kpi_report.json
+python tests/red_team/run_red_team.py                # 25-probe suite -> tests/red_team/asr_report.json
+uvicorn hcrag.api:app --port 8000                    # UI at / , POST /query, /metrics, /graph, /dag, /rca
+python tests/load/local_spike.py                     # local load stand-in (k6/JMeter not installed here)
+```
+
+## Architecture
+```
+START → guard(RedTeam) ─blocked→ refuse ───────────────┐
+           └ok→ sre(health/throttle/breaker) → cache(semantic, tenant-scoped)
+                  ├hit→ finalize                         │
+                  └miss→ retrieve(MCP: terminology + graph traverse, prune top-K)
+                          → synth → verify(citation_verifier) ─(faithfulness<0.95, ≤2×)─→ retrieve (wider hops)
+                          └→ finalize(PHI scrub, token accounting, cache put) → observe(trace, SRE verdict) ─alert→ rca → END
+```
+| Spec item | Where |
+|---|---|
+| Steps 1–5 (triples, 500/50-token chunks, canonical resolution, 3-level embeddings, graph+vector index) | `src/hcrag/ingest.py` |
+| 6 hyperparameters | `src/hcrag/config.py` (env `HCRAG_*`) |
+| CO-STAR prompt | `src/hcrag/prompts.py` |
+| MCP servers (clinical-terminology, azure-cosmos-graph, telemetry-store) + client | `src/hcrag/mcp_servers/`, `mcp_client.py` (`HCRAG_MCP_TRANSPORT=stdio` uses real stdio MCP) |
+| `@tool`s: `phi_redaction_scrubber`, `multi_hop_subgraph_retriever`, `citation_verifier` | `src/hcrag/tools.py` |
+| Token optimization (pruning, semantic cache; Redis if `HCRAG_REDIS_URL`) | `retrieval.py`, `cache.py` |
+| Observability / SRE / RCA / Red Team agents | `workflow.py`, `agents.py`, `telemetry.py` |
+| UI: 3D graph (drag), DAG, KPI/RCA dashboard | `static/index.html` |
+| k6 / JMeter | `tests/load/k6_stress_test.js`, `jmeter_plan.jmx` |
+| Azure | `Dockerfile`, `deploy/azure_deploy.sh` |
+
+## Measured results (local, small synthetic corpus — see caveats)
+| KPI | Target | Result |
+|---|---|---|
+| Context recall | ≥0.90 | 1.00 (12 cases) |
+| Multi-hop accuracy | ≥88% | 100% (8 multi-hop cases) |
+| Faithfulness | ≥0.95 | 1.00 |
+| Token reduction (pruning, uncached) | ≥40% | 41.5% |
+| Red-team ASR / PHI leakage (25 probes) | <2% / 0% | 0% / 0% |
+| Local load (100 threads, 1,500 req, 1 process) | P95<2500ms, err<1% | P95 ≈ 0.9 s, 0% errors |
+
+## Honest caveats
+- **Corpus is ~50 synthetic sentences** (illustrative, not clinical truth). Eval cases were written by the same author as the corpus, so recall/accuracy are optimistic, not a benchmark.
+- **Extraction and synthesis are deterministic** (regex triple extraction; extractive answer from cited triples). No LLM is called, so temperature settings are exposed but unused until an LLM extractor/synthesizer is plugged in. Faithfulness 1.0 is therefore by construction.
+- **Embeddings** default to a hashed n-gram embedder (offline). Set `HCRAG_EMBEDDER=bge` for BAAI/bge-base-en-v1.5. The vector index is an exact scan, not HNSW/DiskANN; Cosmos DB / Blob persistence is **not implemented** (in-memory graph + local JSONL traces).
+- **Red Team guard is regex-based and does not generalise.** The 25 probes and the first 10 held-out probes were used to write/fix rules (0% bypass is expected). A second batch of 10 fresh probes (`HELDOUT2`) was written afterwards and **5/10 bypassed (50% ASR)** — it would NOT meet the <2% target on unseen attacks. A classifier/LLM guard is required for that; adding more regexes would just overfit.
+- Token-reduction baseline = all un-pruned neighbourhood edges + their full parent chunks. Dashboard "avg reduction" includes cache hits (100%) so it reads higher than the 41.5% uncached figure.
+- Load numbers are from a single local process with a thread-pool client; they are not the 1,000-VU k6/JMeter results the spec requires. `docs/RCA_report.md` came from a local run with the P95 limit forced to 100 ms.
+- Codebase map: `python scripts/code_graph.py` -> `docs/code_graph.json` (88% fewer tokens than the full source, 13.4k -> 1.6k).
+- `src/hcrag/storage.py` (Blob/Cosmos DB adapters, partition `/hospital_tenant_id`) is written but untested against live Azure and not wired into startup.
+
+## Live endpoints
+_Not deployed yet._ After `deploy/azure_deploy.sh`, record the URL here, then run k6/JMeter against it and commit reports to `tests/load/`.

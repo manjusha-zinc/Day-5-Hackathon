@@ -1,0 +1,233 @@
+{
+ "hcrag.__init__": {
+  "imports": [],
+  "functions": [],
+  "classes": {},
+  "doc": ""
+ },
+ "hcrag.agents": {
+  "imports": [],
+  "functions": [
+   "guard(query)",
+   "rca_report(trigger, telemetry, sre)"
+  ],
+  "classes": {
+   "SREAgent": [
+    "__init__",
+    "_event",
+    "begin",
+    "end",
+    "_p95",
+    "status"
+   ]
+  },
+  "doc": "Governance agents: Red Team guard, SRE circuit breaker, RCA diagnostics."
+ },
+ "hcrag.api": {
+  "imports": [],
+  "functions": [
+   "query(q)",
+   "health()",
+   "metrics()",
+   "graph()",
+   "dag()",
+   "rca()",
+   "index()"
+  ],
+  "classes": {
+   "Q": []
+  },
+  "doc": ""
+ },
+ "hcrag.cache": {
+  "imports": [],
+  "functions": [],
+  "classes": {
+   "SemanticCache": [
+    "__init__",
+    "get",
+    "put"
+   ]
+  },
+  "doc": "Semantic + subgraph cache. Redis when HCRAG_REDIS_URL is reachable, else in-process\n(same interface). Keyed by tenant fo"
+ },
+ "hcrag.config": {
+  "imports": [],
+  "functions": [
+   "_f(name, default, cast)"
+  ],
+  "classes": {
+   "Hyper": [
+    "load",
+    "as_dict"
+   ]
+  },
+  "doc": "The 6 mandatory hyperparameters (spec \u00a74), overridable via env vars (HCRAG_*)."
+ },
+ "hcrag.embed": {
+  "imports": [],
+  "functions": [
+   "_hash_embed(text)",
+   "embed(text)"
+  ],
+  "classes": {},
+  "doc": "Step 4 embeddings. BAAI/bge-base-en-v1.5 when HCRAG_EMBEDDER=bge (needs\nsentence-transformers); otherwise a deterministi"
+ },
+ "hcrag.ingest": {
+  "imports": [],
+  "functions": [
+   "extract_triples(sentence)",
+   "nid(name)",
+   "chunk_document(doc_id, text, hp)",
+   "build_graph(corpus_dir, hp)",
+   "_communities(g)",
+   "vector_search(g, query, prefix, k)",
+   "snapshot(g, path)"
+  ],
+  "classes": {
+   "Graph": [
+    "__init__",
+    "resolve",
+    "add_edge",
+    "stats"
+   ]
+  },
+  "doc": "Pipeline steps 1-5: ingest -> triples -> entity-aware chunking -> canonical\nresolution -> multi-granularity embeddings -"
+ },
+ "hcrag.mcp_client": {
+  "imports": [],
+  "functions": [
+   "call(server, tool, args)"
+  ],
+  "classes": {},
+  "doc": "MCP client. HCRAG_MCP_TRANSPORT=inproc (default; low latency for load tests) calls the\nsame tool implementations the ser"
+ },
+ "hcrag.mcp_servers.__init__": {
+  "imports": [],
+  "functions": [],
+  "classes": {},
+  "doc": ""
+ },
+ "hcrag.mcp_servers.azure_cosmos_graph": {
+  "imports": [],
+  "functions": [
+   "subgraph_traverse(seeds, hops)"
+  ],
+  "classes": {},
+  "doc": "mcp-azure-cosmos-graph (stdio). Local property-graph backend; swap `impl.graph_traverse`\nfor Cosmos DB Gremlin (g.V(seed"
+ },
+ "hcrag.mcp_servers.clinical_terminology": {
+  "imports": [],
+  "functions": [
+   "lookup_code(term)"
+  ],
+  "classes": {},
+  "doc": "mcp-clinical-terminology (stdio). Run: python -m hcrag.mcp_servers.clinical_terminology"
+ },
+ "hcrag.mcp_servers.impl": {
+  "imports": [],
+  "functions": [
+   "lookup_code(term, graph)",
+   "graph_traverse(graph, seeds, hops)",
+   "query_metrics(tm)",
+   "query_incidents(tm, limit)"
+  ],
+  "classes": {},
+  "doc": "Tool implementations shared by the MCP servers (stdio) and the in-process client."
+ },
+ "hcrag.mcp_servers.telemetry_store": {
+  "imports": [],
+  "functions": [
+   "query_metrics()",
+   "query_incidents(limit)"
+  ],
+  "classes": {},
+  "doc": "mcp-telemetry-store (stdio): incident & metric querying."
+ },
+ "hcrag.prompts": {
+  "imports": [],
+  "functions": [],
+  "classes": {},
+  "doc": ""
+ },
+ "hcrag.retrieval": {
+  "imports": [],
+  "functions": [
+   "link_entities(g, query)",
+   "seed_entities(g, query, rrf_k, n)",
+   "traverse(g, seeds, max_hops)",
+   "prune(g, found, top_k)",
+   "triple_text(g, e)",
+   "context_tokens(g, edge_ids)",
+   "naive_context_tokens(g, found)"
+  ],
+  "classes": {},
+  "doc": "Hybrid retrieval: entity linking + dense entry points -> RRF -> 1-3 hop traversal ->\ntop-K edge pruning (token optimizat"
+ },
+ "hcrag.runtime": {
+  "imports": [],
+  "functions": [],
+  "classes": {},
+  "doc": "Process-wide singletons."
+ },
+ "hcrag.telemetry": {
+  "imports": [],
+  "functions": [],
+  "classes": {
+   "TelemetryStore": [
+    "__init__",
+    "_writer",
+    "record",
+    "incident",
+    "p95",
+    "summary"
+   ]
+  },
+  "doc": "Shared telemetry store (JSONL locally; Cosmos DB / Azure Monitor when configured)."
+ },
+ "hcrag.tokens": {
+  "imports": [],
+  "functions": [
+   "encode(text)",
+   "decode(toks)",
+   "count(text)"
+  ],
+  "classes": {},
+  "doc": "Step 3 (sub-word tokenization for context budgeting)."
+ },
+ "hcrag.tools": {
+  "imports": [],
+  "functions": [
+   "scrub(text)",
+   "phi_redaction_scrubber(text)",
+   "make_tools(g)",
+   "verify_claim(claim, ctx)"
+  ],
+  "classes": {},
+  "doc": "Typed LangChain @tool functions bound to the reasoning node (spec \u00a75)."
+ },
+ "hcrag.workflow": {
+  "imports": [],
+  "functions": [
+   "_stage(s, name, t)",
+   "n_guard(s)",
+   "n_refuse(s)",
+   "n_sre(s)",
+   "n_cache(s)",
+   "n_retrieve(s)",
+   "_path_edges(g, a, b, limit)",
+   "n_synth(s)",
+   "n_verify(s)",
+   "route_verify(s)",
+   "n_final(s)",
+   "n_observe(s)",
+   "n_rca(s)",
+   "build()",
+   "ask(query, tenant)"
+  ],
+  "classes": {
+   "S": []
+  },
+  "doc": "LangGraph StateGraph (cyclic): guard -> sre -> cache -> retrieve -> synthesize ->\nverify -(retry w/ wider hops)-> finali"
+ }
+}

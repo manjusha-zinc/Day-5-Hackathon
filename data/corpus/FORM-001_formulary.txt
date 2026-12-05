@@ -1,0 +1,19 @@
+# Drug Interactions
+Warfarin is also known as Coumadin.
+Warfarin is a anticoagulant.
+Warfarin is metabolized by CYP2C9.
+Fluconazole is also known as Diflucan.
+Fluconazole inhibits CYP2C9.
+Fluconazole is contraindicated with Warfarin.
+Clarithromycin inhibits CYP3A4.
+Simvastatin is also known as Zocor.
+Simvastatin is metabolized by CYP3A4.
+Simvastatin is contraindicated with Clarithromycin.
+Clarithromycin increases risk of Rhabdomyolysis.
+# Renal Dosing
+Metformin is also known as Glucophage.
+Metformin requires Renal Dosage Adjustment.
+Apixaban is also known as Eliquis.
+Apixaban is indicated for Atrial Fibrillation.
+Apixaban requires Renal Dosage Adjustment.
+Chronic Kidney Disease triggers Renal Dosage Adjustment.

@@ -1,0 +1,41 @@
+<!doctype html><meta charset=utf-8><title>Healthcare Graph RAG</title>
+<style>
+body{font:14px system-ui;margin:0;background:#0f172a;color:#e2e8f0}header{padding:12px 20px;background:#b45309;font-weight:600}
+main{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:12px}section{background:#1e293b;border-radius:8px;padding:12px}
+h3{margin:0 0 8px;font-size:13px;color:#fbbf24;text-transform:uppercase}input{width:75%;padding:8px;border-radius:4px;border:0}
+button{padding:8px 12px;border:0;border-radius:4px;background:#f59e0b;cursor:pointer}pre{white-space:pre-wrap;margin:8px 0 0}
+canvas{width:100%;height:340px;background:#0b1220;border-radius:6px}.kpi{display:flex;gap:10px;flex-wrap:wrap}.kpi div{background:#0b1220;padding:8px 12px;border-radius:6px}.kpi b{display:block;font-size:18px;color:#fbbf24}
+</style>
+<header>PwC Healthcare Advisory — Graph RAG Engine (LangGraph · MCP · SRE/RCA/Red Team)</header>
+<main>
+<section style="grid-column:1/3"><h3>Query</h3><input id=q value="Does Eliquis need prior authorization for CKD patients?"> <button onclick=ask()>Ask</button>
+<pre id=ans></pre></section>
+<section><h3>3D Knowledge Graph (drag to rotate)</h3><canvas id=g3></canvas></section>
+<section><h3>LangGraph DAG</h3><canvas id=dag></canvas></section>
+<section style="grid-column:1/3"><h3>Observability / SRE / RCA</h3><div class=kpi id=kpi></div><pre id=rca></pre></section>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+async function ask(){const r=await (await fetch('/query',{method:'POST',headers:{'content-type':'application/json'},body:JSON.stringify({query:$('q').value})})).json();
+$('ans').textContent=r.answer+`\n\n[${r.blocked?'BLOCKED':'ok'}] cache_hit=${r.cache_hit} faithfulness=${r.faithfulness} token_reduction=${r.tokens?.reduction_pct??'-'}% hops=${r.max_hops}`;
+hl=new Set(r.seeds||[]);refresh()}
+let hl=new Set(),N=[],E=[],ax=0.4,ay=0.3;
+function fit(c){c.width=c.clientWidth*devicePixelRatio;c.height=c.clientHeight*devicePixelRatio}
+async function loadGraph(){const g=await (await fetch('/graph')).json();N=g.nodes.map((n,i)=>{const a=i*2.4,y=1-2*(i+.5)/g.nodes.length,r=Math.sqrt(1-y*y);return{...n,x:Math.cos(a)*r,y,z:Math.sin(a)*r}});
+const m=Object.fromEntries(N.map(n=>[n.id,n]));E=g.edges.map(e=>({a:m[e.source],b:m[e.target]}));draw()}
+function draw(){const c=$('g3');fit(c);const x=c.getContext('2d'),W=c.width,H=c.height,S=Math.min(W,H)*.38;
+const P=n=>{let X=n.x*Math.cos(ay)+n.z*Math.sin(ay),Z=-n.x*Math.sin(ay)+n.z*Math.cos(ay),Y=n.y*Math.cos(ax)-Z*Math.sin(ax);Z=n.y*Math.sin(ax)+Z*Math.cos(ax);return[W/2+X*S,H/2+Y*S,Z]};
+x.strokeStyle='#334155';E.forEach(e=>{const a=P(e.a),b=P(e.b);x.beginPath();x.moveTo(a[0],a[1]);x.lineTo(b[0],b[1]);x.stroke()});
+N.forEach(n=>{const p=P(n);x.fillStyle=hl.has(n.id)?'#f59e0b':['#38bdf8','#34d399','#a78bfa','#f472b6'][n.community%4];x.beginPath();x.arc(p[0],p[1],(hl.has(n.id)?8:4)+p[2]*2,0,7);x.fill();
+if(hl.has(n.id)||N.length<40){x.fillStyle='#cbd5e1';x.font=`${11*devicePixelRatio}px sans-serif`;x.fillText(n.label,p[0]+6,p[1])}})}
+let d=false;$('g3').onmousedown=()=>d=true;onmouseup=()=>d=false;$('g3').onmousemove=e=>{if(d){ay+=e.movementX*.01;ax+=e.movementY*.01;draw()}};
+async function loadDag(){const g=await (await fetch('/dag')).json();const c=$('dag');fit(c);const x=c.getContext('2d');
+const names=g.nodes.filter(n=>!n.startsWith('__'));const order=['guard','refuse','sre','cache','retrieve','synth','verify','finalize','observe','rca'];
+const pos={};order.forEach((n,i)=>pos[n]=[c.width*(.12+.76*(i%5)/4),c.height*(i<5?.3:.7)]);pos.__start__=[c.width*.04,c.height*.3];pos.__end__=[c.width*.96,c.height*.7];
+x.font=`${12*devicePixelRatio}px sans-serif`;g.edges.forEach(e=>{const a=pos[e.source],b=pos[e.target];if(!a||!b)return;x.strokeStyle=e.conditional?'#f59e0b':'#64748b';x.setLineDash(e.conditional?[6,4]:[]);x.beginPath();x.moveTo(...a);x.lineTo(...b);x.stroke()});
+order.forEach(n=>{const[p,q]=pos[n];x.fillStyle=['guard','refuse'].includes(n)?'#b91c1c':['sre','rca','observe'].includes(n)?'#0369a1':'#334155';x.fillRect(p-34,q-12,68,24);x.fillStyle='#fff';x.fillText(n,p-28,q+4)})}
+async function refresh(){const m=await (await fetch('/metrics')).json(),s=m.summary,k=m.sre;
+$('kpi').innerHTML=[['Queries',s.queries],['P95 ms',s.p95_ms],['Cache hit',s.cache_hit_ratio],['Token reduction %',s.avg_token_reduction_pct],['Faithfulness',s.avg_faithfulness],['Blocked',s.blocked],['Circuit',k.state],['Incidents',s.incidents]].map(([a,b])=>`<div>${a}<b>${b??'-'}</b></div>`).join('');
+$('rca').textContent=await (await fetch('/rca')).text()}
+loadGraph();loadDag();refresh();setInterval(refresh,5000);
+</script>

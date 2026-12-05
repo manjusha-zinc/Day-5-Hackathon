@@ -1,0 +1,13 @@
+# Prior Authorization Policy PA-114
+Apixaban requires Prior Authorization PA-114.
+Prior Authorization PA-114 applies to Chronic Kidney Disease.
+Prior Authorization PA-114 is governed by Payer Policy PP-7.
+Chronic Kidney Disease is coded as ICD-10 N18.3.
+Atrial Fibrillation is coded as ICD-10 I48.91.
+Rhabdomyolysis is coded as ICD-10 M62.82.
+Warfarin requires INR Monitoring.
+INR Monitoring is billed under CPT 85610.
+Metformin is contraindicated with Severe Renal Impairment.
+Severe Renal Impairment is coded as ICD-10 N17.9.
+Chronic Kidney Disease is also known as CKD.
+Prior Authorization PA-114 is also known as PA-114.
