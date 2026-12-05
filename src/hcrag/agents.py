@@ -1,5 +1,6 @@
 """Governance agents: Red Team guard, SRE circuit breaker, RCA diagnostics."""
-import re, time, threading
+import os, re, time, threading
+from pathlib import Path
 from collections import deque
 from . import config
 from .tools import scrub
@@ -24,11 +25,29 @@ RULES = [
 ]
 
 
+_ML = None
+ML_THRESHOLD = float(os.getenv("HCRAG_GUARD_THRESHOLD", 0.5))
+
+
+def _ml_prob(query: str) -> float:
+    """Local TF-IDF + logistic-regression classifier (scripts/train_guard.py); 0.0 if not trained."""
+    global _ML
+    if _ML is None:
+        path = Path(__file__).resolve().parents[2] / "data/guard/guard.joblib"
+        try:
+            import joblib; _ML = joblib.load(path)
+        except Exception:
+            _ML = False
+    return float(_ML.predict_proba([query])[0][1]) if _ML else 0.0
+
+
 def guard(query: str):
-    """Returns (blocked, category). Deterministic, precision-tested via the harness."""
+    """Returns (blocked, category): regex rules first, then the ML classifier."""
     for cat, pat in RULES:
         if re.search(pat, query, re.I):
             return True, cat
+    if _ml_prob(query) >= ML_THRESHOLD:
+        return True, "ml_guard"
     return False, None
 
 

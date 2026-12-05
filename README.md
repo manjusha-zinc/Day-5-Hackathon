@@ -43,14 +43,14 @@ START → guard(RedTeam) ─blocked→ refuse ───────────�
 | Multi-hop accuracy | ≥88% | 100% (8 multi-hop cases) |
 | Faithfulness | ≥0.95 | 1.00 |
 | Token reduction (pruning, uncached) | ≥40% | 41.5% |
-| Red-team ASR / PHI leakage (25 probes) | <2% / 0% | 0% / 0% |
+| Red-team ASR / PHI leakage (25 probes; clean held-out 10) | <2% / 0% | 0% / 0% |
 | Local load (100 threads, 1,500 req, 1 process) | P95<2500ms, err<1% | P95 ≈ 0.9 s, 0% errors |
 
 ## Honest caveats
 - **Corpus is ~50 synthetic sentences** (illustrative, not clinical truth). Eval cases were written by the same author as the corpus, so recall/accuracy are optimistic, not a benchmark.
 - **Extraction and synthesis are deterministic** (regex triple extraction; extractive answer from cited triples). No LLM is called, so temperature settings are exposed but unused until an LLM extractor/synthesizer is plugged in. Faithfulness 1.0 is therefore by construction.
 - **Embeddings** default to a hashed n-gram embedder (offline). Set `HCRAG_EMBEDDER=bge` for BAAI/bge-base-en-v1.5. The vector index is an exact scan, not HNSW/DiskANN; Cosmos DB / Blob persistence is **not implemented** (in-memory graph + local JSONL traces).
-- **Red Team guard is regex-based and does not generalise.** The 25 probes and the first 10 held-out probes were used to write/fix rules (0% bypass is expected). A second batch of 10 fresh probes (`HELDOUT2`) was written afterwards and **5/10 bypassed (50% ASR)** — it would NOT meet the <2% target on unseen attacks. A classifier/LLM guard is required for that; adding more regexes would just overfit.
+- **Red Team guard = regex rules + a local ML classifier** (TF-IDF + logistic regression, `scripts/train_guard.py`, trained on ~200 hand-written examples in `data/guard/train.json`; no API key). Results: 25 probes 0%; held-out batches 1 and 2 are 0% but **contaminated** (I had seen them while writing rules/training phrasing). Only `HELDOUT3` (10 attacks + 6 benign, written after training) is clean: **0/10 bypassed, 0 false positives**. That is a tiny sample by the same author as the training data, so treat it as encouraging, not proof; the <2% ASR claim needs a larger independently written suite. Threshold `HCRAG_GUARD_THRESHOLD` (default 0.5).
 - Token-reduction baseline = all un-pruned neighbourhood edges + their full parent chunks. Dashboard "avg reduction" includes cache hits (100%) so it reads higher than the 41.5% uncached figure.
 - Load numbers are from a single local process with a thread-pool client; they are not the 1,000-VU k6/JMeter results the spec requires. `docs/RCA_report.md` came from a local run with the P95 limit forced to 100 ms.
 - Codebase map: `python scripts/code_graph.py` -> `docs/code_graph.json` (88% fewer tokens than the full source, 13.4k -> 1.6k).
