@@ -11,3 +11,9 @@ httpx
 # optional: sentence-transformers (BAAI/bge-base-en-v1.5), azure-cosmos, azure-storage-blob, langchain-anthropic
 scikit-learn
 joblib
+pypdf
+python-docx
+hnswlib
+azure-storage-blob
+azure-cosmos
+anthropic

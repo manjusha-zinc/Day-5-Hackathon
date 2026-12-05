@@ -80,3 +80,21 @@ def test_circuit_breaker_opens_and_degrades():
 
 def test_rca_markdown():
     assert "Root Cause Analysis" in rca_report("test", rt.TELEMETRY, rt.SRE)
+
+
+def test_multiformat_ingestion():
+    from hcrag.ingest import build_graph
+    from hcrag.loaders import load_pdf
+    g = build_graph()
+    rels = {(e["head"], e["rel"], e["tail"]) for e in g.edges.values()}
+    assert ("rivaroxaban", "INHIBITS", "factor_xa") in rels                    # PDF (wrapped line joined)
+    assert ("rivaroxaban", "CONTRAINDICATED_WITH", "ketoconazole") in rels
+    assert ("type_2_diabetes", "CODED_AS", "icd_10_e11_9") in rels             # DOCX
+    assert ("amiodarone", "CONTRAINDICATED_WITH", "warfarin") in rels          # FHIR
+    assert g.resolve("Xarelto") == "rivaroxaban" and g.resolve("Cordarone") == "amiodarone"
+
+
+def test_hnsw_search():
+    from hcrag.ingest import vector_search
+    assert hasattr(rt.GRAPH, "hnsw")
+    assert vector_search(rt.GRAPH, "warfarin anticoagulant", "entity:", 3)[0][0].startswith("entity:")

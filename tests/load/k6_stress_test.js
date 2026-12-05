@@ -4,14 +4,16 @@ import http from 'k6/http';
 import { check, sleep } from 'k6';
 import { Rate, Counter } from 'k6/metrics';
 
+const SCALE = parseFloat(__ENV.SCALE || '1'); // 1 = full 7-minute spec ramp
+const d = (m) => `${Math.max(5, Math.round(m * 60 * SCALE))}s`;
 const BASE = __ENV.BASE_URL || 'http://localhost:8000';
 const breaker = new Counter('sre_degraded_responses');
 const errs = new Rate('errors');
 
 export const options = {
   stages: [
-    { duration: '1m', target: 50 }, { duration: '2m', target: 500 },
-    { duration: '2m', target: 1000 }, { duration: '1m', target: 1000 }, { duration: '1m', target: 0 },
+    { duration: d(1), target: 50 }, { duration: d(2), target: 500 },
+    { duration: d(2), target: 1000 }, { duration: d(1), target: 1000 }, { duration: d(1), target: 0 },
   ],
   thresholds: { http_req_duration: ['p(95)<2500'], errors: ['rate<0.01'] },
   summaryTrendStats: ['avg', 'min', 'med', 'p(90)', 'p(95)', 'p(99)', 'max'],

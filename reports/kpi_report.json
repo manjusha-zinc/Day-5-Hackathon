@@ -1,10 +1,10 @@
 {
- "cases": 12,
+ "cases": 16,
  "context_recall": 1.0,
  "multihop_accuracy": 1.0,
  "faithfulness": 1.0,
- "p95_ms_single_thread": 7.18,
- "token_reduction_pct": 41.5,
+ "p95_ms_single_thread": 12.97,
+ "token_reduction_pct": 47.1,
  "targets": {
   "recall": 0.9,
   "faithfulness": 0.95,
@@ -18,73 +18,97 @@
    "q": "What is the contraindication between Fluconazole and Warfarin and why?",
    "recall": 1.0,
    "missing": [],
-   "ms": 17.34
+   "ms": 1061.8
   },
   {
    "q": "Which enzyme metabolizes Zocor and what inhibits it?",
    "recall": 1.0,
    "missing": [],
-   "ms": 6.54
+   "ms": 10.78
   },
   {
    "q": "Does Eliquis need prior authorization for Chronic Kidney Disease patients?",
    "recall": 1.0,
    "missing": [],
-   "ms": 7.18
+   "ms": 10.65
   },
   {
    "q": "What ICD-10 code applies to Chronic Kidney Disease?",
    "recall": 1.0,
    "missing": [],
-   "ms": 6.4
+   "ms": 10.39
   },
   {
    "q": "What monitoring does Coumadin require and how is it billed?",
    "recall": 1.0,
    "missing": [],
-   "ms": 6.5
+   "ms": 10.08
   },
   {
    "q": "Which payer policy governs PA-114?",
    "recall": 1.0,
    "missing": [],
-   "ms": 7.13
+   "ms": 10.86
   },
   {
    "q": "Is Glucophage safe in severe renal impairment?",
    "recall": 1.0,
    "missing": [],
-   "ms": 6.42
+   "ms": 10.82
   },
   {
    "q": "Does Apixaban need renal dosage adjustment for CKD and prior authorization?",
    "recall": 1.0,
    "missing": [],
-   "ms": 6.91
+   "ms": 12.97
   },
   {
    "q": "What regulations govern Protected Health Information?",
    "recall": 1.0,
    "missing": [],
-   "ms": 6.36
+   "ms": 9.37
   },
   {
    "q": "Why is Simvastatin contraindicated with Clarithromycin and what condition risk follows?",
    "recall": 1.0,
    "missing": [],
-   "ms": 6.97
+   "ms": 11.22
   },
   {
    "q": "What ICD-10 code is Atrial Fibrillation and which drug is indicated?",
    "recall": 1.0,
    "missing": [],
-   "ms": 6.57
+   "ms": 10.27
   },
   {
    "q": "What standard applies to Clinical Audit Reports?",
    "recall": 1.0,
    "missing": [],
-   "ms": 6.48
+   "ms": 11.37
+  },
+  {
+   "q": "Is Xarelto contraindicated with Ketoconazole and which enzyme is involved?",
+   "recall": 1.0,
+   "missing": [],
+   "ms": 10.72
+  },
+  {
+   "q": "What ICD-10 code applies to Type 2 Diabetes and how is HbA1c monitoring billed?",
+   "recall": 1.0,
+   "missing": [],
+   "ms": 10.17
+  },
+  {
+   "q": "Is Cordarone contraindicated with Coumadin?",
+   "recall": 1.0,
+   "missing": [],
+   "ms": 11.0
+  },
+  {
+   "q": "How is echocardiography billed for atrial fibrillation patients?",
+   "recall": 1.0,
+   "missing": [],
+   "ms": 11.45
   }
  ]
 }

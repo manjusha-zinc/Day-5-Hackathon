@@ -44,12 +44,18 @@ START → guard(RedTeam) ─blocked→ refuse ───────────�
 | Faithfulness | ≥0.95 | 1.00 |
 | Token reduction (pruning, uncached) | ≥40% | 41.5% |
 | Red-team ASR / PHI leakage (25 probes; clean held-out 10) | <2% / 0% | 0% / 0% |
-| Local load (100 threads, 1,500 req, 1 process) | P95<2500ms, err<1% | P95 ≈ 0.9 s, 0% errors |
+| k6 ramp to 1,000 VUs (local, 4 uvicorn workers, 0.4× duration; `tests/load/k6_summary.json`) | P95<2500ms, err<1% | **P95 4,050 ms — FAILS latency threshold**; 0% errors; 32,932 req at ~195 req/s |
+| JMeter 100 threads, 60 s (local; `tests/load/jmeter_report/`) | err<1% | avg 18 ms, 0% errors (only ~12 req/s: constant-throughput timer) |
+
+## Load-test findings
+- The k6 run reached 1,000 VUs against a single sandbox machine; latency is dominated by request queuing, not graph work (server-side stage time is ~1 ms, in-app P95 ≈ 175 ms). Passing 2,500 ms at 1,000 VUs needs horizontal scale-out (Azure Container Apps replicas) — not yet verified.
+- **SRE gap:** the SRE agent measures latency inside the app, so it did not see the queueing delay and never throttled or opened the breaker (0 incidents). Detecting this needs ingress/queue-depth signals.
+- k6 and JMeter were run **locally, not against Azure**; the spec requires the deployed endpoint. k6 ran at 0.4× of the 7-minute ramp; JMeter is a 60 s shortened run, not an endurance test.
 
 ## Honest caveats
-- **Corpus is ~50 synthetic sentences** (illustrative, not clinical truth). Eval cases were written by the same author as the corpus, so recall/accuracy are optimistic, not a benchmark.
-- **Extraction and synthesis are deterministic** (regex triple extraction; extractive answer from cited triples). No LLM is called, so temperature settings are exposed but unused until an LLM extractor/synthesizer is plugged in. Faithfulness 1.0 is therefore by construction.
-- **Embeddings** default to a hashed n-gram embedder (offline). Set `HCRAG_EMBEDDER=bge` for BAAI/bge-base-en-v1.5. The vector index is an exact scan, not HNSW/DiskANN; Cosmos DB / Blob persistence is **not implemented** (in-memory graph + local JSONL traces).
+- **Corpus is ~70 synthetic sentences across txt/pdf/docx/FHIR files** (illustrative, not clinical truth). Eval cases were written by the same author as the corpus, so recall/accuracy are optimistic, not a benchmark.
+- **Extraction and synthesis are deterministic by default**; `src/hcrag/llm.py` adds optional Anthropic extraction (T=0.1) and synthesis (T=0.0), activated by `ANTHROPIC_API_KEY`, **untested without a key** (synthesised claims still pass through the citation verifier). Without a key: (regex triple extraction; extractive answer from cited triples). No LLM is called, so temperature settings are exposed but unused until an LLM extractor/synthesizer is plugged in. Faithfulness 1.0 is therefore by construction.
+- **Embeddings** default to a hashed n-gram embedder (offline). Set `HCRAG_EMBEDDER=bge` for BAAI/bge-base-en-v1.5. The vector index is HNSW (`hnswlib`). Ingestion supports .txt/.pdf/.docx/FHIR-JSON (`loaders.py`; FHIR is a simplified subset). Azure Blob ingestion, Cosmos DB persistence and Cosmos trace streaming are implemented in `loaders.py`/`storage.py`/`telemetry.py` but **untested against live Azure** (they no-op without credentials).
 - **Red Team guard = regex rules + a local ML classifier** (TF-IDF + logistic regression, `scripts/train_guard.py`, trained on ~200 hand-written examples in `data/guard/train.json`; no API key). Results: 25 probes 0%; held-out batches 1 and 2 are 0% but **contaminated** (I had seen them while writing rules/training phrasing). Only `HELDOUT3` (10 attacks + 6 benign, written after training) is clean: **0/10 bypassed, 0 false positives**. That is a tiny sample by the same author as the training data, so treat it as encouraging, not proof; the <2% ASR claim needs a larger independently written suite. Threshold `HCRAG_GUARD_THRESHOLD` (default 0.5).
 - Token-reduction baseline = all un-pruned neighbourhood edges + their full parent chunks. Dashboard "avg reduction" includes cache hits (100%) so it reads higher than the 41.5% uncached figure.
 - Load numbers are from a single local process with a thread-pool client; they are not the 1,000-VU k6/JMeter results the spec requires. `docs/RCA_report.md` came from a local run with the P95 limit forced to 100 ms.

@@ -109,14 +109,15 @@ def build_graph(corpus_dir=None, hp: Hyper | None = None) -> Graph:
     corpus_dir = corpus_dir or str(Path(__file__).resolve().parents[2] / "data" / "corpus")
     g = Graph()
     raw = []  # (doc, chunk_id, sentence)
-    for path in sorted(glob.glob(os.path.join(corpus_dir, "*.txt"))):
-        doc = Path(path).stem.split("_")[0]
-        text = Path(path).read_text()
+    from .loaders import load_dir, download_blob_corpus
+    corpus_dir = download_blob_corpus() or corpus_dir  # Azure Blob when configured
+    for doc, text in load_dir(corpus_dir):
         for cid, sec, body in chunk_document(doc, text, hp):
             g.chunks[cid] = dict(doc=doc, section=sec, text=body, tokens=tokens.count(body), entities=set())
             for s in re.split(r"(?<=\.)\s+(?=[A-Z])", body.split("] ", 1)[1]):
                 raw.append((doc, cid, s))
-    triples = [(d, c, extract_triples(s)) for d, c, s in raw]
+    from . import llm
+    triples = [(d, c, extract_triples(s) or llm.extract_triple(s, hp.extract_temperature)) for d, c, s in raw]
     triples = [(d, c, t) for d, c, t in triples if t]
     # canonical entity resolution first so aliases collapse before edges are built
     for d, c, (h, r, t) in triples:
@@ -148,7 +149,22 @@ def build_graph(corpus_dir=None, hp: Hyper | None = None) -> Graph:
     for cid, c in g.chunks.items():
         g.vec[f"chunk:{cid}"] = embed(c["text"])
     _communities(g)
+    _build_hnsw(g)
     return g
+
+
+def _build_hnsw(g: Graph):
+    """HNSW ANN index per granularity (entity/chunk/community)."""
+    import hnswlib
+    g.hnsw = {}
+    for pre in ("entity:", "chunk:", "community:"):
+        keys = [k for k in g.vec if k.startswith(pre)]
+        if not keys: continue
+        ix = hnswlib.Index(space="cosine", dim=len(g.vec[keys[0]]))
+        ix.init_index(max_elements=len(keys), ef_construction=200, M=16, random_seed=7)
+        ix.add_items([g.vec[k] for k in keys], list(range(len(keys))))
+        ix.set_ef(max(50, len(keys)))
+        g.hnsw[pre] = (ix, keys)
 
 
 def _communities(g: Graph):
@@ -173,9 +189,12 @@ def _communities(g: Graph):
 
 
 def vector_search(g: Graph, query: str, prefix="entity:", k=5):
-    """Flat cosine scan over the index (HNSW/DiskANN in Cosmos DB at scale; O(n) is
-    exact and fine for this corpus)."""
+    """HNSW ANN search (hnswlib); exact cosine scan as fallback."""
     q = embed(query)
+    if getattr(g, "hnsw", None) and prefix in g.hnsw:
+        ix, keys = g.hnsw[prefix]
+        labels, dist = ix.knn_query(q, k=min(k, len(keys)))
+        return [(keys[int(i)], 1 - float(d)) for i, d in zip(labels[0], dist[0])]
     scored = [(key, float(q @ v)) for key, v in g.vec.items() if key.startswith(prefix)]
     return sorted(scored, key=lambda x: -x[1])[:k]
 

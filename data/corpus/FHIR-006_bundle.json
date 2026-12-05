@@ -1,0 +1,51 @@
+{
+ "resourceType": "Bundle",
+ "entry": [
+  {
+   "resource": {
+    "resourceType": "MedicationKnowledge",
+    "code": {
+     "text": "Amiodarone"
+    },
+    "synonym": [
+     "Cordarone"
+    ],
+    "relatedMedicationKnowledge": [
+     {
+      "type": {
+       "text": "contraindicated"
+      },
+      "reference": {
+       "display": "Warfarin"
+      }
+     }
+    ],
+    "indicationGuideline": [
+     {
+      "indication": [
+       {
+        "concept": {
+         "text": "Atrial Fibrillation"
+        }
+       }
+      ]
+     }
+    ]
+   }
+  },
+  {
+   "resource": {
+    "resourceType": "Condition",
+    "code": {
+     "text": "Heart Failure",
+     "coding": [
+      {
+       "system": "http://hl7.org/fhir/sid/icd-10",
+       "code": "I50.9"
+      }
+     ]
+    }
+   }
+  }
+ ]
+}

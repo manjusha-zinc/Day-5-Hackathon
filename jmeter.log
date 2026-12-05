@@ -1,0 +1,336 @@
+2026-12-05 08:45:29,498 INFO o.a.j.u.JMeterUtils: Setting Locale to en_EN
+2026-12-05 08:45:29,559 INFO o.a.j.JMeter: Loading user properties from: /tmp/tools/jmx/apache-jmeter-5.6.3/bin/user.properties
+2026-12-05 08:45:29,560 INFO o.a.j.JMeter: Loading system properties from: /tmp/tools/jmx/apache-jmeter-5.6.3/bin/system.properties
+2026-12-05 08:45:29,561 INFO o.a.j.JMeter: Setting JMeter property: HOST=127.0.0.1
+2026-12-05 08:45:29,561 INFO o.a.j.JMeter: Setting JMeter property: PORT=8003
+2026-12-05 08:45:29,561 INFO o.a.j.JMeter: Setting JMeter property: THREADS=100
+2026-12-05 08:45:29,561 INFO o.a.j.JMeter: Setting JMeter property: RAMP=10
+2026-12-05 08:45:29,561 INFO o.a.j.JMeter: Setting JMeter property: DURATION=60
+2026-12-05 08:45:29,583 INFO o.a.j.JMeter: Copyright (c) 1998-2024 The Apache Software Foundation
+2026-12-05 08:45:29,584 INFO o.a.j.JMeter: Version 5.6.3
+2026-12-05 08:45:29,584 INFO o.a.j.JMeter: java.version=25.0.3-ea
+2026-12-05 08:45:29,584 INFO o.a.j.JMeter: java.vm.name=OpenJDK 64-Bit Server VM
+2026-12-05 08:45:29,584 INFO o.a.j.JMeter: os.name=Linux
+2026-12-05 08:45:29,584 INFO o.a.j.JMeter: os.arch=amd64
+2026-12-05 08:45:29,584 INFO o.a.j.JMeter: os.version=7.0.0-1005-gcp
+2026-12-05 08:45:29,584 INFO o.a.j.JMeter: file.encoding=UTF-8
+2026-12-05 08:45:29,585 INFO o.a.j.JMeter: java.awt.headless=true
+2026-12-05 08:45:29,585 INFO o.a.j.JMeter: Max memory     =1073741824
+2026-12-05 08:45:29,585 INFO o.a.j.JMeter: Available Processors =4
+2026-12-05 08:45:29,628 INFO o.a.j.JMeter: Default Locale=English (EN)
+2026-12-05 08:45:29,629 INFO o.a.j.JMeter: JMeter  Locale=English (EN)
+2026-12-05 08:45:29,629 INFO o.a.j.JMeter: JMeterHome=/tmp/tools/jmx/apache-jmeter-5.6.3
+2026-12-05 08:45:29,629 INFO o.a.j.JMeter: user.dir  =/home/labuser/Day 5 Hackathon/hcrag
+2026-12-05 08:45:29,629 INFO o.a.j.JMeter: PWD       =/home/labuser/Day 5 Hackathon/hcrag
+2026-12-05 08:45:29,636 INFO o.a.j.JMeter: IP: 10.160.15.240 Name: ubuntu FullName: ubuclaude-12ea1f42-99fa-4e2c-9169-4991e86dbd7a.asia-south1-a.c.upgradb2b-vm-429818.internal
+2026-12-05 08:45:29,654 INFO o.a.j.JMeter: Setting property 'jmeter.reportgenerator.outputdir' to:'/home/labuser/Day 5 Hackathon/hcrag/tests/load/jmeter_report'
+2026-12-05 08:45:29,658 INFO o.a.j.s.FileServer: Default base='/home/labuser/Day 5 Hackathon/hcrag'
+2026-12-05 08:45:29,660 INFO o.a.j.s.FileServer: Set new base='/home/labuser/Day 5 Hackathon/hcrag/tests/load'
+2026-12-05 08:45:30,218 INFO o.a.j.s.SaveService: Testplan (JMX) version: 2.2. Testlog (JTL) version: 2.2
+2026-12-05 08:45:30,273 INFO o.a.j.s.SaveService: Using SaveService properties version 5.0
+2026-12-05 08:45:30,279 INFO o.a.j.s.SaveService: Using SaveService properties file encoding UTF-8
+2026-12-05 08:45:30,285 INFO o.a.j.s.SaveService: Loading file: tests/load/jmeter_plan.jmx
+2026-12-05 08:45:30,376 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/html is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-05 08:45:30,376 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xhtml+xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-05 08:45:30,376 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for application/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-05 08:45:30,376 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/xml is org.apache.jmeter.protocol.http.parser.LagartoBasedHtmlParser
+2026-12-05 08:45:30,376 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/vnd.wap.wml is org.apache.jmeter.protocol.http.parser.RegexpHTMLParser
+2026-12-05 08:45:30,376 INFO o.a.j.p.h.s.HTTPSamplerBase: Parser for text/css is org.apache.jmeter.protocol.http.parser.CssParser
+2026-12-05 08:45:30,401 INFO o.a.j.JMeter: Creating summariser <summary>
+2026-12-05 08:45:30,416 INFO o.a.j.r.d.ReportGenerator: ReportGenerator will use for Parsing the separator: ','
+2026-12-05 08:45:30,416 INFO o.a.j.r.d.ReportGenerator: Will generate report at end of test from  results file: tests/load/jmeter_results.jtl
+2026-12-05 08:45:30,416 INFO o.a.j.r.d.ReportGenerator: Reading report generator properties from: /tmp/tools/jmx/apache-jmeter-5.6.3/bin/reportgenerator.properties
+2026-12-05 08:45:30,417 INFO o.a.j.r.d.ReportGenerator: Merging with JMeter properties
+2026-12-05 08:45:30,421 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.temp_dir' not found, using default value 'temp' instead.
+2026-12-05 08:45:30,425 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.apdex_per_transaction' not found, using default value 'null' instead.
+2026-12-05 08:45:30,425 INFO o.a.j.r.c.ReportGeneratorConfiguration: apdex_per_transaction is empty, not APDEX per transaction customization
+2026-12-05 08:45:30,425 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.sample_filter' not found, using default value 'null' instead.
+2026-12-05 08:45:30,426 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.report_title' not found, using default value 'null' instead.
+2026-12-05 08:45:30,426 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.start_date' not found, using default value 'null' instead.
+2026-12-05 08:45:30,426 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.end_date' not found, using default value 'null' instead.
+2026-12-05 08:45:30,426 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.date_format' not found, using default value 'null' instead.
+2026-12-05 08:45:30,426 INFO o.a.j.r.c.ReportGeneratorConfiguration: Will use date range start date: null, end date: null
+2026-12-05 08:45:30,431 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.totalTPS.exclude_controllers' not found, using default value 'false' instead.
+2026-12-05 08:45:30,431 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.activeThreadsOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-12-05 08:45:30,431 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.timeVsThreads.exclude_controllers' not found, using default value 'false' instead.
+2026-12-05 08:45:30,432 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimeDistribution.exclude_controllers' not found, using default value 'false' instead.
+2026-12-05 08:45:30,432 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.transactionsPerSecond.exclude_controllers' not found, using default value 'false' instead.
+2026-12-05 08:45:30,432 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentiles.exclude_controllers' not found, using default value 'false' instead.
+2026-12-05 08:45:30,432 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimePercentilesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-12-05 08:45:30,432 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.responseTimesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-12-05 08:45:30,433 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.connectTimeOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-12-05 08:45:30,433 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.graph.latenciesOverTime.exclude_controllers' not found, using default value 'false' instead.
+2026-12-05 08:45:30,434 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.filters_only_sample_series' not found, using default value 'true' instead.
+2026-12-05 08:45:30,434 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.series_filter' not found, using default value '' instead.
+2026-12-05 08:45:30,435 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.json.show_controllers_only' not found, using default value 'false' instead.
+2026-12-05 08:45:30,435 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.filters_only_sample_series' not found, using default value 'true' instead.
+2026-12-05 08:45:30,435 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.series_filter' not found, using default value '' instead.
+2026-12-05 08:45:30,435 INFO o.a.j.r.c.ReportGeneratorConfiguration: Property 'jmeter.reportgenerator.exporter.html.show_controllers_only' not found, using default value 'false' instead.
+2026-12-05 08:45:30,460 INFO o.a.j.e.StandardJMeterEngine: Running the test!
+2026-12-05 08:45:30,461 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-12-05 08:45:30,461 INFO o.a.j.s.SampleEvent: List of sample_variables: []
+2026-12-05 08:45:30,467 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must contain the string: '.functions.'
+2026-12-05 08:45:30,468 INFO o.a.j.e.u.CompoundVariable: Note: Function class names must not contain the string: '.gui.'
+2026-12-05 08:45:30,574 INFO o.a.j.JMeter: Running test (1796460330574)
+2026-12-05 08:45:30,619 INFO o.a.j.e.StandardJMeterEngine: Starting ThreadGroup: 1 : Sustained throughput + endurance
+2026-12-05 08:45:30,620 INFO o.a.j.e.StandardJMeterEngine: Starting 100 threads for group Sustained throughput + endurance.
+2026-12-05 08:45:30,620 INFO o.a.j.e.StandardJMeterEngine: Thread will continue on error
+2026-12-05 08:45:30,620 INFO o.a.j.t.ThreadGroup: Starting thread group... number=1 threads=100 ramp-up=10 delayedStart=false
+2026-12-05 08:45:30,631 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-1
+2026-12-05 08:45:30,726 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-2
+2026-12-05 08:45:30,739 INFO o.a.j.t.ThreadGroup: Started thread group number 1
+2026-12-05 08:45:30,739 INFO o.a.j.e.StandardJMeterEngine: All thread groups have been started
+2026-12-05 08:45:30,764 INFO o.a.j.p.h.s.HTTPHCAbstractImpl: Local host = ubuntu
+2026-12-05 08:45:30,772 INFO o.a.j.p.h.s.HTTPHC4Impl: HTTP request retry count = 0
+2026-12-05 08:45:30,774 INFO o.a.j.s.SampleResult: Note: Sample TimeStamps are START times
+2026-12-05 08:45:30,775 INFO o.a.j.s.SampleResult: sampleresult.default.encoding is set to UTF-8
+2026-12-05 08:45:30,775 INFO o.a.j.s.SampleResult: sampleresult.useNanoTime=true
+2026-12-05 08:45:30,775 INFO o.a.j.s.SampleResult: sampleresult.nanoThreadSleep=5000
+2026-12-05 08:45:30,825 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-3
+2026-12-05 08:45:30,923 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-4
+2026-12-05 08:45:30,974 INFO o.a.j.r.Summariser: summary +      1 in 00:00:00 =    2.5/s Avg:    41 Min:    41 Max:    41 Err:     0 (0.00%) Active: 4 Started: 4 Finished: 0
+2026-12-05 08:45:31,023 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-5
+2026-12-05 08:45:31,122 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-6
+2026-12-05 08:45:31,222 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-7
+2026-12-05 08:45:31,322 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-8
+2026-12-05 08:45:31,421 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-9
+2026-12-05 08:45:31,521 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-10
+2026-12-05 08:45:31,625 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-11
+2026-12-05 08:45:31,724 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-12
+2026-12-05 08:45:31,823 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-13
+2026-12-05 08:45:31,921 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-14
+2026-12-05 08:45:32,021 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-15
+2026-12-05 08:45:32,121 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-16
+2026-12-05 08:45:32,221 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-17
+2026-12-05 08:45:32,321 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-18
+2026-12-05 08:45:32,421 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-19
+2026-12-05 08:45:32,520 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-20
+2026-12-05 08:45:32,622 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-21
+2026-12-05 08:45:32,722 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-22
+2026-12-05 08:45:32,822 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-23
+2026-12-05 08:45:32,923 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-24
+2026-12-05 08:45:33,021 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-25
+2026-12-05 08:45:33,122 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-26
+2026-12-05 08:45:33,221 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-27
+2026-12-05 08:45:33,322 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-28
+2026-12-05 08:45:33,421 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-29
+2026-12-05 08:45:33,522 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-30
+2026-12-05 08:45:33,623 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-31
+2026-12-05 08:45:33,721 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-32
+2026-12-05 08:45:33,822 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-33
+2026-12-05 08:45:33,922 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-34
+2026-12-05 08:45:34,022 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-35
+2026-12-05 08:45:34,121 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-36
+2026-12-05 08:45:34,222 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-37
+2026-12-05 08:45:34,322 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-38
+2026-12-05 08:45:34,421 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-39
+2026-12-05 08:45:34,522 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-40
+2026-12-05 08:45:34,621 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-41
+2026-12-05 08:45:34,721 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-42
+2026-12-05 08:45:34,821 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-43
+2026-12-05 08:45:34,921 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-44
+2026-12-05 08:45:35,021 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-45
+2026-12-05 08:45:35,121 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-46
+2026-12-05 08:45:35,222 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-47
+2026-12-05 08:45:35,321 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-48
+2026-12-05 08:45:35,423 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-49
+2026-12-05 08:45:35,522 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-50
+2026-12-05 08:45:35,622 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-51
+2026-12-05 08:45:35,721 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-52
+2026-12-05 08:45:35,821 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-53
+2026-12-05 08:45:35,923 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-54
+2026-12-05 08:45:36,021 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-55
+2026-12-05 08:45:36,121 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-56
+2026-12-05 08:45:36,222 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-57
+2026-12-05 08:45:36,321 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-58
+2026-12-05 08:45:36,421 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-59
+2026-12-05 08:45:36,522 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-60
+2026-12-05 08:45:36,621 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-61
+2026-12-05 08:45:36,723 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-62
+2026-12-05 08:45:36,823 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-63
+2026-12-05 08:45:36,921 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-64
+2026-12-05 08:45:37,022 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-65
+2026-12-05 08:45:37,122 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-66
+2026-12-05 08:45:37,223 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-67
+2026-12-05 08:45:37,321 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-68
+2026-12-05 08:45:37,422 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-69
+2026-12-05 08:45:37,521 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-70
+2026-12-05 08:45:37,621 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-71
+2026-12-05 08:45:37,724 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-72
+2026-12-05 08:45:37,823 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-73
+2026-12-05 08:45:37,922 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-74
+2026-12-05 08:45:38,022 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-75
+2026-12-05 08:45:38,123 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-76
+2026-12-05 08:45:38,224 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-77
+2026-12-05 08:45:38,325 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-78
+2026-12-05 08:45:38,422 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-79
+2026-12-05 08:45:38,521 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-80
+2026-12-05 08:45:38,620 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-81
+2026-12-05 08:45:38,721 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-82
+2026-12-05 08:45:38,821 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-83
+2026-12-05 08:45:38,923 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-84
+2026-12-05 08:45:39,021 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-85
+2026-12-05 08:45:39,121 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-86
+2026-12-05 08:45:39,221 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-87
+2026-12-05 08:45:39,321 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-88
+2026-12-05 08:45:39,421 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-89
+2026-12-05 08:45:39,521 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-90
+2026-12-05 08:45:39,622 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-91
+2026-12-05 08:45:39,722 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-92
+2026-12-05 08:45:39,821 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-93
+2026-12-05 08:45:39,924 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-94
+2026-12-05 08:45:40,023 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-95
+2026-12-05 08:45:40,121 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-96
+2026-12-05 08:45:40,221 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-97
+2026-12-05 08:45:40,324 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-98
+2026-12-05 08:45:40,422 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-99
+2026-12-05 08:45:40,521 INFO o.a.j.t.JMeterThread: Thread started: Sustained throughput + endurance 1-100
+2026-12-05 08:46:00,168 INFO o.a.j.r.Summariser: summary +    389 in 00:00:29 =   13.3/s Avg:    19 Min:     9 Max:    87 Err:     0 (0.00%) Active: 100 Started: 100 Finished: 0
+2026-12-05 08:46:00,169 INFO o.a.j.r.Summariser: summary =    390 in 00:00:30 =   13.2/s Avg:    20 Min:     9 Max:    87 Err:     0 (0.00%)
+2026-12-05 08:46:20,736 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-51
+2026-12-05 08:46:20,935 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-26
+2026-12-05 08:46:20,936 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-52
+2026-12-05 08:46:21,133 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-53
+2026-12-05 08:46:21,335 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-27
+2026-12-05 08:46:21,343 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-54
+2026-12-05 08:46:21,533 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-55
+2026-12-05 08:46:21,738 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-14
+2026-12-05 08:46:21,739 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-3
+2026-12-05 08:46:21,750 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-7
+2026-12-05 08:46:21,750 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-28
+2026-12-05 08:46:21,750 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-56
+2026-12-05 08:46:21,934 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-57
+2026-12-05 08:46:22,133 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-58
+2026-12-05 08:46:22,138 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-29
+2026-12-05 08:46:22,333 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-59
+2026-12-05 08:46:22,534 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-15
+2026-12-05 08:46:22,542 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-30
+2026-12-05 08:46:22,543 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-60
+2026-12-05 08:46:22,734 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-61
+2026-12-05 08:46:22,944 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-62
+2026-12-05 08:46:22,944 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-31
+2026-12-05 08:46:23,135 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-63
+2026-12-05 08:46:23,340 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-32
+2026-12-05 08:46:23,340 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-4
+2026-12-05 08:46:23,341 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-16
+2026-12-05 08:46:23,344 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-64
+2026-12-05 08:46:23,533 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-65
+2026-12-05 08:46:23,734 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-66
+2026-12-05 08:46:23,734 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-33
+2026-12-05 08:46:23,934 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-67
+2026-12-05 08:46:24,144 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-68
+2026-12-05 08:46:24,144 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-17
+2026-12-05 08:46:24,158 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-34
+2026-12-05 08:46:24,334 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-69
+2026-12-05 08:46:24,535 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-70
+2026-12-05 08:46:24,539 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-35
+2026-12-05 08:46:24,735 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-71
+2026-12-05 08:46:24,936 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-9
+2026-12-05 08:46:24,937 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-18
+2026-12-05 08:46:24,941 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-36
+2026-12-05 08:46:24,946 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-72
+2026-12-05 08:46:25,135 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-73
+2026-12-05 08:46:25,336 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-74
+2026-12-05 08:46:25,347 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-37
+2026-12-05 08:46:25,537 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-75
+2026-12-05 08:46:25,737 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-76
+2026-12-05 08:46:25,744 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-19
+2026-12-05 08:46:25,749 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-38
+2026-12-05 08:46:25,936 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-77
+2026-12-05 08:46:26,146 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-78
+2026-12-05 08:46:26,149 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-39
+2026-12-05 08:46:26,334 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-79
+2026-12-05 08:46:26,541 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-5
+2026-12-05 08:46:26,541 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-40
+2026-12-05 08:46:26,551 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-10
+2026-12-05 08:46:26,555 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-20
+2026-12-05 08:46:26,565 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-80
+2026-12-05 08:46:26,733 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-81
+2026-12-05 08:46:26,934 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-82
+2026-12-05 08:46:26,934 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-41
+2026-12-05 08:46:27,136 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-83
+2026-12-05 08:46:27,336 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-84
+2026-12-05 08:46:27,337 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-42
+2026-12-05 08:46:27,345 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-21
+2026-12-05 08:46:27,533 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-85
+2026-12-05 08:46:27,736 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-86
+2026-12-05 08:46:27,740 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-43
+2026-12-05 08:46:27,934 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-87
+2026-12-05 08:46:28,139 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-88
+2026-12-05 08:46:28,148 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-11
+2026-12-05 08:46:28,152 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-22
+2026-12-05 08:46:28,155 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-44
+2026-12-05 08:46:28,333 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-89
+2026-12-05 08:46:28,533 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-90
+2026-12-05 08:46:28,534 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-45
+2026-12-05 08:46:28,736 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-91
+2026-12-05 08:46:28,938 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-23
+2026-12-05 08:46:28,939 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-46
+2026-12-05 08:46:28,940 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-92
+2026-12-05 08:46:29,134 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-93
+2026-12-05 08:46:29,336 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-94
+2026-12-05 08:46:29,339 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-47
+2026-12-05 08:46:29,537 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-95
+2026-12-05 08:46:29,738 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-48
+2026-12-05 08:46:29,740 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-12
+2026-12-05 08:46:29,741 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-96
+2026-12-05 08:46:29,741 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-6
+2026-12-05 08:46:29,752 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-24
+2026-12-05 08:46:29,759 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-2
+2026-12-05 08:46:29,771 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-1
+2026-12-05 08:46:29,935 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-97
+2026-12-05 08:46:30,135 INFO o.a.j.r.Summariser: summary +    300 in 00:00:30 =   10.0/s Avg:    16 Min:     9 Max:    48 Err:     0 (0.00%) Active: 8 Started: 100 Finished: 92
+2026-12-05 08:46:30,135 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-98
+2026-12-05 08:46:30,136 INFO o.a.j.r.Summariser: summary =    690 in 00:01:00 =   11.6/s Avg:    18 Min:     9 Max:    87 Err:     0 (0.00%)
+2026-12-05 08:46:30,136 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-49
+2026-12-05 08:46:30,334 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-99
+2026-12-05 08:46:30,537 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-100
+2026-12-05 08:46:30,537 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-25
+2026-12-05 08:46:30,543 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-50
+2026-12-05 08:46:30,634 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-8
+2026-12-05 08:46:30,637 INFO o.a.j.t.JMeterThread: Thread finished: Sustained throughput + endurance 1-13
+2026-12-05 08:46:30,637 INFO o.a.j.e.StandardJMeterEngine: Notifying test listeners of end of test
+2026-12-05 08:46:30,638 INFO o.a.j.r.Summariser: summary +      7 in 00:00:01 =   13.9/s Avg:    13 Min:    11 Max:    19 Err:     0 (0.00%) Active: 0 Started: 100 Finished: 100
+2026-12-05 08:46:30,638 INFO o.a.j.r.Summariser: summary =    697 in 00:01:00 =   11.6/s Avg:    18 Min:     9 Max:    87 Err:     0 (0.00%)
+2026-12-05 08:46:30,639 INFO o.a.j.JMeter: Generating Dashboard
+2026-12-05 08:46:30,639 INFO o.a.j.r.d.ReportGenerator: Flushing result collector before report Generation
+2026-12-05 08:46:30,654 INFO o.a.j.r.p.NormalizerSampleConsumer: Using format, 'ms', to parse timeStamp field
+2026-12-05 08:46:30,826 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): beginDate produced 0 samples
+2026-12-05 08:46:30,826 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.AggregateConsumer#stopProducing(): endDate produced 0 samples
+2026-12-05 08:46:30,829 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ApdexSummaryConsumer#stopProducing(): apdexSummary produced 0 samples
+2026-12-05 08:46:30,830 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.RequestsSummaryConsumer#stopProducing(): requestsSummary produced 0 samples
+2026-12-05 08:46:30,838 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.StatisticsSummaryConsumer#stopProducing(): statisticsSummary produced 0 samples
+2026-12-05 08:46:30,841 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.Top5ErrorsBySamplerConsumer#stopProducing(): top5ErrorsBySampler produced 0 samples
+2026-12-05 08:46:30,841 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.ErrorsSummaryConsumer#stopProducing(): errorsSummary produced 0 samples
+2026-12-05 08:46:30,841 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.HitsPerSecondGraphConsumer#stopProducing(): hitsPerSecond produced 0 samples
+2026-12-05 08:46:30,874 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyVSRequestGraphConsumer#stopProducing(): latencyVsRequest produced 0 samples
+2026-12-05 08:46:30,875 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.SyntheticResponseTimeDistributionGraphConsumer#stopProducing(): syntheticResponseTimeDistribution produced 0 samples
+2026-12-05 08:46:30,875 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.BytesThroughputGraphConsumer#stopProducing(): bytesThroughputOverTime produced 0 samples
+2026-12-05 08:46:30,875 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.CodesPerSecondGraphConsumer#stopProducing(): codesPerSecond produced 0 samples
+2026-12-05 08:46:30,892 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeVSRequestGraphConsumer#stopProducing(): responseTimeVsRequest produced 0 samples
+2026-12-05 08:46:30,893 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): startIntervalControlerFilter produced 4879 samples
+2026-12-05 08:46:30,893 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TotalTPSGraphConsumer#stopProducing(): totalTPS produced 0 samples
+2026-12-05 08:46:30,893 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ActiveThreadsGraphConsumer#stopProducing(): activeThreadsOverTime produced 0 samples
+2026-12-05 08:46:30,893 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TimeVSThreadGraphConsumer#stopProducing(): timeVsThreads produced 0 samples
+2026-12-05 08:46:30,894 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeDistributionGraphConsumer#stopProducing(): responseTimeDistribution produced 0 samples
+2026-12-05 08:46:30,894 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.TransactionsPerSecondGraphConsumer#stopProducing(): transactionsPerSecond produced 0 samples
+2026-12-05 08:46:30,894 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesGraphConsumer#stopProducing(): responseTimePercentiles produced 0 samples
+2026-12-05 08:46:30,896 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimePercentilesOverTimeGraphConsumer#stopProducing(): responseTimePercentilesOverTime produced 0 samples
+2026-12-05 08:46:30,897 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ResponseTimeOverTimeGraphConsumer#stopProducing(): responseTimesOverTime produced 0 samples
+2026-12-05 08:46:30,897 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.ConnectTimeOverTimeGraphConsumer#stopProducing(): connectTimeOverTime produced 0 samples
+2026-12-05 08:46:30,897 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.graph.impl.LatencyOverTimeGraphConsumer#stopProducing(): latenciesOverTime produced 0 samples
+2026-12-05 08:46:30,897 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): nameFilter produced 10455 samples
+2026-12-05 08:46:30,897 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.FilterConsumer#stopProducing(): dateRangeFilter produced 2091 samples
+2026-12-05 08:46:30,897 INFO o.a.j.r.p.AbstractSampleConsumer: class org.apache.jmeter.report.processor.NormalizerSampleConsumer#stopProducing(): normalizer produced 697 samples
+2026-12-05 08:46:30,898 INFO o.a.j.r.p.CsvFileSampleSource: produce(): 697 samples produced in 208ms on channel 0
+2026-12-05 08:46:30,898 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'json' of className:'org.apache.jmeter.report.dashboard.JsonExporter'
+2026-12-05 08:46:31,004 INFO o.a.j.r.d.JsonExporter: Found data for consumer statisticsSummary in context
+2026-12-05 08:46:31,005 INFO o.a.j.r.d.JsonExporter: Creating statistics for overall
+2026-12-05 08:46:31,005 INFO o.a.j.r.d.JsonExporter: Creating statistics for other transactions
+2026-12-05 08:46:31,006 INFO o.a.j.r.d.JsonExporter: Checking output folder
+2026-12-05 08:46:31,006 INFO o.a.j.r.d.JsonExporter: Writing statistics JSON to /home/labuser/Day 5 Hackathon/hcrag/tests/load/jmeter_report/statistics.json
+2026-12-05 08:46:31,068 INFO o.a.j.r.d.ReportGenerator: Exporting data using exporter:'html' of className:'org.apache.jmeter.report.dashboard.HtmlTemplateExporter'
+2026-12-05 08:46:31,072 INFO o.a.j.r.d.HtmlTemplateExporter: Will generate dashboard in folder: /home/labuser/Day 5 Hackathon/hcrag/tests/load/jmeter_report
+2026-12-05 08:46:31,241 INFO o.a.j.r.d.HtmlTemplateExporter: Report will be generated in: /home/labuser/Day 5 Hackathon/hcrag/tests/load/jmeter_report, creating folder structure
+2026-12-05 08:46:31,248 INFO o.a.j.r.d.TemplateVisitor: Copying folder from '/tmp/tools/jmx/apache-jmeter-5.6.3/bin/report-template' to '/home/labuser/Day 5 Hackathon/hcrag/tests/load/jmeter_report', got message: /home/labuser/Day 5 Hackathon/hcrag/tests/load/jmeter_report, found non empty folder with following content [/home/labuser/Day 5 Hackathon/hcrag/tests/load/jmeter_report/statistics.json], will be ignored
+2026-12-05 08:46:31,580 INFO o.a.j.JMeter: Dashboard generated

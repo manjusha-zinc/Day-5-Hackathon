@@ -1,0 +1,50 @@
+{
+  "GET /metrics (SRE/cache/RU watch)" : {
+    "transaction" : "GET /metrics (SRE/cache/RU watch)",
+    "sampleCount" : 332,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 17.063253012048186,
+    "medianResTime" : 14.0,
+    "minResTime" : 9.0,
+    "maxResTime" : 59.0,
+    "pct1ResTime" : 28.69999999999999,
+    "pct2ResTime" : 33.0,
+    "pct3ResTime" : 50.36000000000013,
+    "throughput" : 5.580394661646553,
+    "receivedKBytesPerSec" : 3.112396969652402,
+    "sentKBytesPerSec" : 0.8337894367499243
+  },
+  "Total" : {
+    "transaction" : "Total",
+    "sampleCount" : 697,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 18.572453371592545,
+    "medianResTime" : 16.0,
+    "minResTime" : 9.0,
+    "maxResTime" : 87.0,
+    "pct1ResTime" : 30.0,
+    "pct2ResTime" : 36.0,
+    "pct3ResTime" : 59.01999999999998,
+    "throughput" : 11.664686291901662,
+    "receivedKBytesPerSec" : 18.074340932672836,
+    "sentKBytesPerSec" : 2.517639673949425
+  },
+  "POST /query (multi-hop)" : {
+    "transaction" : "POST /query (multi-hop)",
+    "sampleCount" : 365,
+    "errorCount" : 0,
+    "errorPct" : 0.0,
+    "meanResTime" : 19.945205479452042,
+    "medianResTime" : 17.0,
+    "minResTime" : 10.0,
+    "maxResTime" : 87.0,
+    "pct1ResTime" : 31.400000000000034,
+    "pct2ResTime" : 37.0,
+    "pct3ResTime" : 82.3599999999999,
+    "throughput" : 6.108479908958547,
+    "receivedKBytesPerSec" : 14.975434680057905,
+    "sentKBytesPerSec" : 1.6874643061854635
+  }
+}

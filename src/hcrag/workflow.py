@@ -94,6 +94,10 @@ def n_synth(s: S):
     # chain edges first, then seed-adjacent, then deeper hops; within tier by weight/hop
     ranked = sorted(s["edges"], key=lambda e: (e not in chain, not touch(e), -g.edges[e]["weight"] / s["found"].get(e, (1,))[0]))[:12]
     claims = []
+    from . import llm
+    llm_claims = llm.synthesize(s["query"], s["context"], COSTAR, rt.HP.synth_temperature)
+    if llm_claims:
+        return dict(claims=llm_claims, stage_ms=s["stage_ms"], answer="")
     for e in ranked:
         ed = g.edges[e]
         claims.append(f"{g.nodes[ed['head']]['label']} {REL_PHRASE.get(ed['rel'], ed['rel'].lower())} "

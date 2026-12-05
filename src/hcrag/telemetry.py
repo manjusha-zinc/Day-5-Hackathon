@@ -16,11 +16,25 @@ class TelemetryStore:
     def _writer(self):
         while True:
             rec = self.q.get()
+            self._cosmos(rec)
             try:
                 LOG.parent.mkdir(exist_ok=True)
                 with open(LOG, "a") as f: f.write(json.dumps(rec) + "\n")
             except Exception:
                 pass
+
+    def _cosmos(self, rec):
+        """Stream traces to Cosmos DB (container `traces`, pk /hospital_tenant_id) when COSMOS_URL/KEY set. UNTESTED live."""
+        import os
+        if not (os.getenv("COSMOS_URL") and os.getenv("COSMOS_KEY")): return
+        try:
+            if not hasattr(self, "_cc"):
+                from azure.cosmos import CosmosClient, PartitionKey
+                self._cc = CosmosClient(os.environ["COSMOS_URL"], os.environ["COSMOS_KEY"]).create_database_if_not_exists("hcrag") \
+                    .create_container_if_not_exists("traces", partition_key=PartitionKey(path="/hospital_tenant_id"))
+            self._cc.upsert_item({**rec, "id": rec["request_id"], "hospital_tenant_id": rec.get("tenant", "na")})
+        except Exception:
+            pass
 
     def record(self, rec):
         self.traces.append(rec)

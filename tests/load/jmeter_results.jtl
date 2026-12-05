@@ -1,0 +1,698 @@
+timeStamp,elapsed,label,responseCode,responseMessage,threadName,dataType,success,failureMessage,bytes,sentBytes,grpThreads,allThreads,URL,Latency,IdleTime,Connect
+1796460330925,41,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-4,text,true,,2490,282,4,4,http://127.0.0.1:8003/query,33,0,10
+1796460330885,81,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-1,text,true,,2490,282,4,4,http://127.0.0.1:8003/query,76,0,50
+1796460330886,85,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-3,text,true,,2490,282,4,4,http://127.0.0.1:8003/query,85,0,49
+1796460330884,87,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-2,text,true,,2490,282,4,4,http://127.0.0.1:8003/query,87,0,51
+1796460331024,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-5,text,true,,2522,282,5,5,http://127.0.0.1:8003/query,15,0,1
+1796460331124,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-6,text,true,,2522,282,6,6,http://127.0.0.1:8003/query,15,0,1
+1796460331141,12,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-2,text,true,,573,153,6,6,http://127.0.0.1:8003/metrics,12,0,1
+1796460331141,19,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-1,text,true,,573,153,6,6,http://127.0.0.1:8003/metrics,19,0,1
+1796460331227,12,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-3,text,true,,573,153,7,7,http://127.0.0.1:8003/metrics,12,0,1
+1796460331223,17,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-7,text,true,,2522,282,7,7,http://127.0.0.1:8003/query,16,0,1
+1796460331324,14,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-4,text,true,,572,153,8,8,http://127.0.0.1:8003/metrics,14,0,1
+1796460331323,23,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-8,text,true,,2522,282,8,8,http://127.0.0.1:8003/query,23,0,1
+1796460331423,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-9,text,true,,2522,282,9,9,http://127.0.0.1:8003/query,15,0,1
+1796460331523,27,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-5,text,true,,573,153,10,10,http://127.0.0.1:8003/metrics,27,0,1
+1796460331523,30,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-10,text,true,,2521,283,10,10,http://127.0.0.1:8003/query,29,0,1
+1796460331627,16,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-11,text,true,,2522,283,11,11,http://127.0.0.1:8003/query,15,0,1
+1796460331723,20,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-6,text,true,,573,153,12,12,http://127.0.0.1:8003/metrics,20,0,1
+1796460331726,24,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-12,text,true,,2522,283,12,12,http://127.0.0.1:8003/query,24,0,1
+1796460331741,18,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-2,text,true,,2490,282,12,12,http://127.0.0.1:8003/query,18,0,1
+1796460331742,18,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-1,text,true,,2490,282,12,12,http://127.0.0.1:8003/query,18,0,3
+1796460331825,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-13,text,true,,2522,283,13,13,http://127.0.0.1:8003/query,15,0,1
+1796460331927,12,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-3,text,true,,2489,282,14,14,http://127.0.0.1:8003/query,12,0,1
+1796460331923,17,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-7,text,true,,572,153,14,14,http://127.0.0.1:8003/metrics,17,0,1
+1796460331923,19,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-14,text,true,,2522,283,14,14,http://127.0.0.1:8003/query,19,0,1
+1796460332023,16,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-15,text,true,,2522,283,15,15,http://127.0.0.1:8003/query,16,0,1
+1796460332128,13,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-4,text,true,,2490,282,16,16,http://127.0.0.1:8003/query,12,0,1
+1796460332123,29,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-8,text,true,,573,153,16,16,http://127.0.0.1:8003/metrics,29,0,1
+1796460332123,32,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-16,text,true,,2522,283,16,16,http://127.0.0.1:8003/query,32,0,1
+1796460332223,16,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-17,text,true,,2522,283,17,17,http://127.0.0.1:8003/query,15,0,1
+1796460332322,12,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-9,text,true,,573,153,18,18,http://127.0.0.1:8003/metrics,11,0,1
+1796460332323,17,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-18,text,true,,2522,283,18,18,http://127.0.0.1:8003/query,17,0,1
+1796460332423,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-19,text,true,,2522,283,19,19,http://127.0.0.1:8003/query,15,0,1
+1796460332522,18,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-10,text,true,,573,153,20,20,http://127.0.0.1:8003/metrics,17,0,1
+1796460332521,21,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-20,text,true,,2522,283,20,20,http://127.0.0.1:8003/query,20,0,1
+1796460332523,20,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-5,text,true,,2520,282,20,20,http://127.0.0.1:8003/query,20,0,2
+1796460332623,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-21,text,true,,2522,283,21,21,http://127.0.0.1:8003/query,15,0,1
+1796460332726,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-11,text,true,,573,153,22,22,http://127.0.0.1:8003/metrics,11,0,1
+1796460332723,17,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-22,text,true,,2522,283,22,22,http://127.0.0.1:8003/query,17,0,1
+1796460332823,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-23,text,true,,2522,283,23,23,http://127.0.0.1:8003/query,14,0,1
+1796460332923,13,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-6,text,true,,2490,282,24,24,http://127.0.0.1:8003/query,13,0,1
+1796460332941,13,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-2,text,true,,572,153,24,24,http://127.0.0.1:8003/metrics,12,0,1
+1796460332925,30,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-12,text,true,,573,153,24,24,http://127.0.0.1:8003/metrics,30,0,1
+1796460332924,33,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-24,text,true,,2522,283,24,24,http://127.0.0.1:8003/query,33,0,1
+1796460332941,21,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-1,text,true,,572,153,24,24,http://127.0.0.1:8003/metrics,21,0,2
+1796460333023,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-25,text,true,,2521,283,25,25,http://127.0.0.1:8003/query,15,0,1
+1796460333125,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-13,text,true,,573,153,26,26,http://127.0.0.1:8003/metrics,10,0,0
+1796460333123,18,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-26,text,true,,2522,283,26,26,http://127.0.0.1:8003/query,17,0,1
+1796460333223,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-27,text,true,,2522,283,27,27,http://127.0.0.1:8003/query,15,0,1
+1796460333322,18,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-14,text,true,,573,153,28,28,http://127.0.0.1:8003/metrics,17,0,1
+1796460333327,26,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-3,text,true,,572,153,28,28,http://127.0.0.1:8003/metrics,26,0,0
+1796460333324,33,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-7,text,true,,2522,282,28,28,http://127.0.0.1:8003/query,32,0,1
+1796460333323,34,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-28,text,true,,2521,283,28,28,http://127.0.0.1:8003/query,34,0,1
+1796460333422,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-29,text,true,,2522,283,29,29,http://127.0.0.1:8003/query,15,0,1
+1796460333522,15,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-15,text,true,,572,153,30,30,http://127.0.0.1:8003/metrics,15,0,1
+1796460333524,19,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-30,text,true,,2522,283,30,30,http://127.0.0.1:8003/query,19,0,1
+1796460333624,16,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-31,text,true,,2522,283,31,31,http://127.0.0.1:8003/query,16,0,1
+1796460333724,16,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-4,text,true,,572,153,32,32,http://127.0.0.1:8003/metrics,16,0,1
+1796460333722,19,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-32,text,true,,2521,283,32,32,http://127.0.0.1:8003/query,19,0,1
+1796460333722,31,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-16,text,true,,573,153,32,32,http://127.0.0.1:8003/metrics,31,0,1
+1796460333725,31,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-8,text,true,,2522,282,32,32,http://127.0.0.1:8003/query,31,0,0
+1796460333823,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-33,text,true,,2522,283,33,33,http://127.0.0.1:8003/query,15,0,1
+1796460333922,17,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-17,text,true,,573,153,34,34,http://127.0.0.1:8003/metrics,17,0,1
+1796460333924,17,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-34,text,true,,2522,283,34,34,http://127.0.0.1:8003/query,17,0,0
+1796460334023,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-35,text,true,,2521,283,35,35,http://127.0.0.1:8003/query,15,0,1
+1796460334123,17,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-36,text,true,,2522,283,36,36,http://127.0.0.1:8003/query,17,0,0
+1796460334123,20,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-9,text,true,,2490,282,36,36,http://127.0.0.1:8003/query,19,0,0
+1796460334122,22,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-18,text,true,,573,153,36,36,http://127.0.0.1:8003/metrics,22,0,1
+1796460334224,14,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-37,text,true,,2522,283,37,37,http://127.0.0.1:8003/query,14,0,1
+1796460334322,12,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-19,text,true,,573,153,38,38,http://127.0.0.1:8003/metrics,12,0,1
+1796460334324,23,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-38,text,true,,2522,283,38,38,http://127.0.0.1:8003/query,23,0,1
+1796460334423,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-39,text,true,,2521,283,39,39,http://127.0.0.1:8003/query,15,0,0
+1796460334522,20,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-20,text,true,,573,153,40,40,http://127.0.0.1:8003/metrics,20,0,0
+1796460334523,21,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-40,text,true,,2522,283,40,40,http://127.0.0.1:8003/query,21,0,2
+1796460334522,22,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-10,text,true,,2490,283,40,40,http://127.0.0.1:8003/query,22,0,0
+1796460334524,21,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-5,text,true,,573,153,40,40,http://127.0.0.1:8003/metrics,21,0,3
+1796460334623,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-41,text,true,,2522,283,41,41,http://127.0.0.1:8003/query,15,0,1
+1796460334723,13,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-21,text,true,,572,153,42,42,http://127.0.0.1:8003/metrics,12,0,1
+1796460334722,19,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-42,text,true,,2521,283,42,42,http://127.0.0.1:8003/query,19,0,2
+1796460334822,16,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-43,text,true,,2522,283,43,43,http://127.0.0.1:8003/query,16,0,2
+1796460334923,12,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-22,text,true,,573,153,44,44,http://127.0.0.1:8003/metrics,12,0,1
+1796460334922,16,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-44,text,true,,2522,283,44,44,http://127.0.0.1:8003/query,16,0,1
+1796460334926,19,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-11,text,true,,2489,283,44,44,http://127.0.0.1:8003/query,19,0,0
+1796460335022,17,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-45,text,true,,2522,283,45,45,http://127.0.0.1:8003/query,17,0,2
+1796460335122,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-23,text,true,,573,153,46,46,http://127.0.0.1:8003/metrics,11,0,0
+1796460335122,17,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-46,text,true,,2521,283,46,46,http://127.0.0.1:8003/query,16,0,1
+1796460335223,17,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-47,text,true,,2522,283,47,47,http://127.0.0.1:8003/query,17,0,2
+1796460335325,13,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-24,text,true,,573,153,48,48,http://127.0.0.1:8003/metrics,13,0,2
+1796460335323,29,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-6,text,true,,571,153,48,48,http://127.0.0.1:8003/metrics,29,0,1
+1796460335341,13,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-1,text,true,,2490,282,48,48,http://127.0.0.1:8003/query,13,0,0
+1796460335326,33,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-12,text,true,,2522,283,48,48,http://127.0.0.1:8003/query,32,0,1
+1796460335341,22,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-2,text,true,,2490,282,48,48,http://127.0.0.1:8003/query,22,0,1
+1796460335322,45,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-48,text,true,,2521,283,48,48,http://127.0.0.1:8003/query,44,0,1
+1796460335424,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-49,text,true,,2521,283,49,49,http://127.0.0.1:8003/query,15,0,1
+1796460335522,12,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-25,text,true,,573,153,50,50,http://127.0.0.1:8003/metrics,12,0,1
+1796460335523,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-50,text,true,,2522,283,50,50,http://127.0.0.1:8003/query,15,0,1
+1796460335623,16,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-51,text,true,,2522,283,51,51,http://127.0.0.1:8003/query,15,0,2
+1796460335722,16,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-26,text,true,,573,153,52,52,http://127.0.0.1:8003/metrics,16,0,1
+1796460335723,18,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-52,text,true,,2521,283,52,52,http://127.0.0.1:8003/query,18,0,0
+1796460335725,28,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-13,text,true,,2522,283,52,52,http://127.0.0.1:8003/query,27,0,1
+1796460335822,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-53,text,true,,2522,283,53,53,http://127.0.0.1:8003/query,15,0,1
+1796460335922,12,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-27,text,true,,573,153,54,54,http://127.0.0.1:8003/metrics,12,0,1
+1796460335925,17,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-54,text,true,,2521,283,54,54,http://127.0.0.1:8003/query,16,0,1
+1796460336022,14,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-55,text,true,,2522,283,55,55,http://127.0.0.1:8003/query,14,0,0
+1796460336122,20,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-56,text,true,,2522,283,56,56,http://127.0.0.1:8003/query,20,0,1
+1796460336127,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-3,text,true,,2490,282,56,56,http://127.0.0.1:8003/query,15,0,2
+1796460336124,19,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-7,text,true,,571,153,56,56,http://127.0.0.1:8003/metrics,19,0,1
+1796460336123,30,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-28,text,true,,573,153,56,56,http://127.0.0.1:8003/metrics,30,0,0
+1796460336122,34,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-14,text,true,,2521,283,56,56,http://127.0.0.1:8003/query,34,0,1
+1796460336223,16,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-57,text,true,,2522,283,57,57,http://127.0.0.1:8003/query,15,0,1
+1796460336322,17,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-29,text,true,,573,153,58,58,http://127.0.0.1:8003/metrics,17,0,1
+1796460336323,17,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-58,text,true,,2521,283,58,58,http://127.0.0.1:8003/query,17,0,0
+1796460336423,16,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-59,text,true,,2521,283,59,59,http://127.0.0.1:8003/query,15,0,1
+1796460336522,14,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-15,text,true,,2490,283,60,60,http://127.0.0.1:8003/query,13,0,1
+1796460336523,26,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-30,text,true,,571,153,60,60,http://127.0.0.1:8003/metrics,25,0,1
+1796460336523,34,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-60,text,true,,2521,283,60,60,http://127.0.0.1:8003/query,33,0,1
+1796460336622,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-61,text,true,,2522,283,61,61,http://127.0.0.1:8003/query,14,0,1
+1796460336724,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-31,text,true,,573,153,62,62,http://127.0.0.1:8003/metrics,10,0,1
+1796460336724,16,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-62,text,true,,2522,283,62,62,http://127.0.0.1:8003/query,15,0,2
+1796460336824,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-63,text,true,,2522,283,63,63,http://127.0.0.1:8003/query,15,0,1
+1796460336924,25,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-8,text,true,,571,153,64,64,http://127.0.0.1:8003/metrics,25,0,0
+1796460336923,30,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-64,text,true,,2522,283,64,64,http://127.0.0.1:8003/query,30,0,0
+1796460336922,35,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-16,text,true,,2490,283,64,64,http://127.0.0.1:8003/query,35,0,1
+1796460336924,34,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-4,text,true,,2490,282,64,64,http://127.0.0.1:8003/query,34,0,0
+1796460336922,36,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-32,text,true,,572,153,64,64,http://127.0.0.1:8003/metrics,35,0,1
+1796460337023,16,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-65,text,true,,2522,283,65,65,http://127.0.0.1:8003/query,16,0,1
+1796460337123,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-33,text,true,,571,153,66,66,http://127.0.0.1:8003/metrics,11,0,1
+1796460337124,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-66,text,true,,2521,283,66,66,http://127.0.0.1:8003/query,15,0,0
+1796460337224,16,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-67,text,true,,2522,283,67,67,http://127.0.0.1:8003/query,16,0,2
+1796460337323,16,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-34,text,true,,572,153,68,68,http://127.0.0.1:8003/metrics,15,0,3
+1796460337322,28,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-17,text,true,,2522,283,68,68,http://127.0.0.1:8003/query,28,0,1
+1796460337322,30,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-68,text,true,,2522,283,68,68,http://127.0.0.1:8003/query,30,0,2
+1796460337423,16,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-69,text,true,,2521,283,69,69,http://127.0.0.1:8003/query,16,0,2
+1796460337522,13,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-35,text,true,,572,153,70,70,http://127.0.0.1:8003/metrics,13,0,1
+1796460337523,17,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-70,text,true,,2522,283,70,70,http://127.0.0.1:8003/query,17,0,2
+1796460337622,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-71,text,true,,2522,283,71,71,http://127.0.0.1:8003/query,15,0,1
+1796460337722,17,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-36,text,true,,573,153,72,72,http://127.0.0.1:8003/metrics,17,0,1
+1796460337722,28,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-9,text,true,,572,153,72,72,http://127.0.0.1:8003/metrics,28,0,1
+1796460337727,26,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-72,text,true,,2522,283,72,72,http://127.0.0.1:8003/query,26,0,1
+1796460337722,36,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-18,text,true,,2522,283,72,72,http://127.0.0.1:8003/query,36,0,1
+1796460337824,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-73,text,true,,2521,283,73,73,http://127.0.0.1:8003/query,14,0,1
+1796460337923,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-37,text,true,,573,153,74,74,http://127.0.0.1:8003/metrics,10,0,1
+1796460337923,19,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-74,text,true,,2522,283,74,74,http://127.0.0.1:8003/query,19,0,1
+1796460338023,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-75,text,true,,2522,283,75,75,http://127.0.0.1:8003/query,15,0,1
+1796460338125,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-38,text,true,,573,153,76,76,http://127.0.0.1:8003/metrics,11,0,0
+1796460338123,14,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-19,text,true,,2490,283,76,76,http://127.0.0.1:8003/query,14,0,0
+1796460338124,19,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-76,text,true,,2522,283,76,76,http://127.0.0.1:8003/query,19,0,2
+1796460338225,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-77,text,true,,2522,283,77,77,http://127.0.0.1:8003/query,15,0,1
+1796460338322,12,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-39,text,true,,571,153,78,78,http://127.0.0.1:8003/metrics,12,0,1
+1796460338326,14,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-78,text,true,,2522,283,78,78,http://127.0.0.1:8003/query,14,0,0
+1796460338423,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-79,text,true,,2521,283,79,79,http://127.0.0.1:8003/query,15,0,1
+1796460338522,17,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-10,text,true,,571,153,80,80,http://127.0.0.1:8003/metrics,16,0,0
+1796460338522,20,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-80,text,true,,2521,283,80,80,http://127.0.0.1:8003/query,20,0,2
+1796460338521,25,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-20,text,true,,2490,283,80,80,http://127.0.0.1:8003/query,24,0,1
+1796460338523,26,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-5,text,true,,2490,282,80,80,http://127.0.0.1:8003/query,26,0,5
+1796460338523,29,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-40,text,true,,571,153,80,80,http://127.0.0.1:8003/metrics,28,0,0
+1796460338622,16,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-81,text,true,,2521,283,81,81,http://127.0.0.1:8003/query,16,0,1
+1796460338722,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-41,text,true,,571,153,82,82,http://127.0.0.1:8003/metrics,11,0,1
+1796460338722,16,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-82,text,true,,2522,283,82,82,http://127.0.0.1:8003/query,15,0,1
+1796460338823,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-83,text,true,,2522,283,83,83,http://127.0.0.1:8003/query,14,0,1
+1796460338924,16,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-84,text,true,,2522,283,84,84,http://127.0.0.1:8003/query,16,0,0
+1796460338922,25,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-42,text,true,,573,153,84,84,http://127.0.0.1:8003/metrics,25,0,1
+1796460338923,27,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-21,text,true,,2522,283,84,84,http://127.0.0.1:8003/query,27,0,0
+1796460339023,14,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-85,text,true,,2522,283,85,85,http://127.0.0.1:8003/query,14,0,0
+1796460339122,21,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-43,text,true,,571,153,86,86,http://127.0.0.1:8003/metrics,21,0,1
+1796460339122,27,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-86,text,true,,2521,283,86,86,http://127.0.0.1:8003/query,27,0,1
+1796460339222,16,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-87,text,true,,2522,283,87,87,http://127.0.0.1:8003/query,16,0,1
+1796460339323,14,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-22,text,true,,2490,283,88,88,http://127.0.0.1:8003/query,14,0,2
+1796460339322,16,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-44,text,true,,573,153,88,88,http://127.0.0.1:8003/metrics,16,0,1
+1796460339326,20,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-11,text,true,,571,153,88,88,http://127.0.0.1:8003/metrics,20,0,0
+1796460339322,27,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-88,text,true,,2522,283,88,88,http://127.0.0.1:8003/query,27,0,1
+1796460339422,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-89,text,true,,2522,283,89,89,http://127.0.0.1:8003/query,15,0,1
+1796460339522,13,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-45,text,true,,571,153,90,90,http://127.0.0.1:8003/metrics,13,0,1
+1796460339522,17,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-90,text,true,,2522,283,90,90,http://127.0.0.1:8003/query,16,0,1
+1796460339624,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-91,text,true,,2522,283,91,91,http://127.0.0.1:8003/query,15,0,1
+1796460339723,19,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-92,text,true,,2522,283,92,92,http://127.0.0.1:8003/query,18,0,2
+1796460339722,27,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-46,text,true,,571,153,92,92,http://127.0.0.1:8003/metrics,27,0,1
+1796460339722,30,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-23,text,true,,2522,283,92,92,http://127.0.0.1:8003/query,30,0,1
+1796460339822,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-93,text,true,,2522,283,93,93,http://127.0.0.1:8003/query,15,0,1
+1796460339923,12,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-47,text,true,,572,153,94,94,http://127.0.0.1:8003/metrics,12,0,1
+1796460339925,23,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-94,text,true,,2521,283,94,94,http://127.0.0.1:8003/query,23,0,1
+1796460340024,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-95,text,true,,2522,283,95,95,http://127.0.0.1:8003/query,15,0,1
+1796460340126,19,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-12,text,true,,573,153,96,96,http://127.0.0.1:8003/metrics,19,0,1
+1796460340124,37,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-6,text,true,,2490,282,96,96,http://127.0.0.1:8003/query,34,0,0
+1796460340122,40,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-48,text,true,,571,153,96,96,http://127.0.0.1:8003/metrics,40,0,1
+1796460340124,41,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-24,text,true,,2522,283,96,96,http://127.0.0.1:8003/query,41,0,1
+1796460340123,45,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-96,text,true,,2522,283,96,96,http://127.0.0.1:8003/query,45,0,0
+1796460340141,33,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-2,text,true,,571,153,96,96,http://127.0.0.1:8003/metrics,33,0,1
+1796460340141,33,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-1,text,true,,571,153,96,96,http://127.0.0.1:8003/metrics,33,0,1
+1796460340222,16,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-97,text,true,,2521,283,97,97,http://127.0.0.1:8003/query,15,0,1
+1796460340324,14,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-49,text,true,,572,153,98,98,http://127.0.0.1:8003/metrics,13,0,1
+1796460340325,17,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-98,text,true,,2522,283,98,98,http://127.0.0.1:8003/query,17,0,1
+1796460340423,16,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-99,text,true,,2522,283,99,99,http://127.0.0.1:8003/query,16,0,1
+1796460340522,14,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-25,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,14,0,0
+1796460340522,19,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-100,text,true,,2522,284,100,100,http://127.0.0.1:8003/query,19,0,1
+1796460340523,24,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-50,text,true,,572,153,100,100,http://127.0.0.1:8003/metrics,24,0,1
+1796460340723,10,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-51,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,10,0,1
+1796460340922,14,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-52,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,14,0,1
+1796460340925,14,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-13,text,true,,572,153,100,100,http://127.0.0.1:8003/metrics,14,0,0
+1796460340922,18,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-26,text,true,,2521,283,100,100,http://127.0.0.1:8003/query,18,0,1
+1796460341122,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-53,text,true,,572,153,100,100,http://127.0.0.1:8003/metrics,11,0,1
+1796460341324,10,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-54,text,true,,572,153,100,100,http://127.0.0.1:8003/metrics,10,0,1
+1796460341322,16,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-27,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,16,0,1
+1796460341522,10,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-55,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,10,0,0
+1796460341723,17,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-7,text,true,,2521,282,100,100,http://127.0.0.1:8003/query,17,0,1
+1796460341722,31,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-14,text,true,,572,153,100,100,http://127.0.0.1:8003/metrics,31,0,1
+1796460341722,39,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-56,text,true,,572,153,100,100,http://127.0.0.1:8003/metrics,39,0,1
+1796460341727,37,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-3,text,true,,572,153,100,100,http://127.0.0.1:8003/metrics,37,0,1
+1796460341723,45,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-28,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,45,0,1
+1796460341923,10,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-57,text,true,,572,153,100,100,http://127.0.0.1:8003/metrics,10,0,0
+1796460342122,22,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-58,text,true,,572,153,100,100,http://127.0.0.1:8003/metrics,22,0,1
+1796460342122,22,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-29,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,22,0,1
+1796460342322,10,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-59,text,true,,572,153,100,100,http://127.0.0.1:8003/metrics,10,0,0
+1796460342523,14,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-30,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,14,0,0
+1796460342523,16,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-60,text,true,,572,153,100,100,http://127.0.0.1:8003/metrics,15,0,0
+1796460342523,17,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-15,text,true,,572,153,100,100,http://127.0.0.1:8003/metrics,17,0,0
+1796460342722,10,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-61,text,true,,572,153,100,100,http://127.0.0.1:8003/metrics,10,0,0
+1796460342923,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-62,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,11,0,0
+1796460342924,16,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-31,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,16,0,2
+1796460343124,10,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-63,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,10,0,1
+1796460343322,16,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-64,text,true,,573,153,100,100,http://127.0.0.1:8003/metrics,16,0,0
+1796460343322,19,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-32,text,true,,2521,283,100,100,http://127.0.0.1:8003/query,19,0,0
+1796460343322,22,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-16,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,22,0,1
+1796460343323,22,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-8,text,true,,2522,282,100,100,http://127.0.0.1:8003/query,22,0,2
+1796460343324,23,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-4,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,23,0,0
+1796460343522,10,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-65,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,10,0,0
+1796460343723,13,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-33,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,13,0,1
+1796460343723,15,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-66,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,15,0,1
+1796460343924,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-67,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,11,0,1
+1796460344121,14,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-68,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,14,0,1
+1796460344123,22,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-34,text,true,,2489,283,100,100,http://127.0.0.1:8003/query,22,0,0
+1796460344122,24,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-17,text,true,,573,153,100,100,http://127.0.0.1:8003/metrics,24,0,1
+1796460344323,10,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-69,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,10,0,0
+1796460344522,13,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-35,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,13,0,1
+1796460344522,16,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-70,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,16,0,1
+1796460344722,12,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-71,text,true,,573,153,100,100,http://127.0.0.1:8003/metrics,12,0,1
+1796460344922,14,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-18,text,true,,573,153,100,100,http://127.0.0.1:8003/metrics,14,0,1
+1796460344922,24,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-9,text,true,,2490,282,100,100,http://127.0.0.1:8003/query,24,0,1
+1796460344925,31,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-72,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,31,0,1
+1796460344922,37,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-36,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,37,0,1
+1796460345123,16,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-73,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,16,0,0
+1796460345322,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-74,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,11,0,0
+1796460345323,16,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-37,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,16,0,1
+1796460345523,12,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-75,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,11,0,1
+1796460345723,12,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-38,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,12,0,0
+1796460345722,14,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-19,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,14,0,1
+1796460345723,14,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-76,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,14,0,0
+1796460345926,10,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-77,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,10,0,1
+1796460346123,11,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-39,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,11,0,1
+1796460346126,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-78,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,11,0,1
+1796460346324,9,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-79,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,9,0,0
+1796460346523,17,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-80,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,16,0,0
+1796460346523,18,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-20,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,18,0,0
+1796460346523,19,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-10,text,true,,2521,283,100,100,http://127.0.0.1:8003/query,19,0,0
+1796460346526,18,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-40,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,18,0,0
+1796460346524,26,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-5,text,true,,573,153,100,100,http://127.0.0.1:8003/metrics,26,0,1
+1796460346722,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-81,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,10,0,1
+1796460346923,12,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-82,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,12,0,1
+1796460346923,16,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-41,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,16,0,1
+1796460347123,12,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-83,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,12,0,1
+1796460347324,13,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-21,text,true,,573,153,100,100,http://127.0.0.1:8003/metrics,12,0,0
+1796460347327,14,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-84,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,14,0,0
+1796460347323,19,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-42,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,19,0,1
+1796460347523,12,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-85,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,12,0,1
+1796460347723,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-86,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,11,0,1
+1796460347723,12,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-43,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,11,0,1
+1796460347923,14,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-87,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,14,0,0
+1796460348124,33,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-22,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,33,0,1
+1796460348123,36,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-88,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,35,0,1
+1796460348127,40,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-11,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,40,0,0
+1796460348123,48,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-44,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,48,0,1
+1796460348323,12,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-89,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,11,0,1
+1796460348523,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-90,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,11,0,1
+1796460348523,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-45,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,15,0,1
+1796460348724,10,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-91,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,10,0,0
+1796460348923,12,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-23,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,11,0,1
+1796460348923,16,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-92,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,16,0,1
+1796460348923,18,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-46,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,18,0,1
+1796460349123,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-93,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,11,0,1
+1796460349326,15,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-94,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,14,0,1
+1796460349324,19,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-47,text,true,,2521,283,100,100,http://127.0.0.1:8003/query,19,0,1
+1796460349524,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-95,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,11,0,1
+1796460349723,25,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-48,text,true,,2489,283,100,100,http://127.0.0.1:8003/query,25,0,1
+1796460349724,30,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-6,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,29,0,1
+1796460349723,36,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-96,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,36,0,1
+1796460349724,38,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-24,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,38,0,1
+1796460349726,38,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-12,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,38,0,0
+1796460349742,25,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-1,text,true,,2490,282,100,100,http://127.0.0.1:8003/query,25,0,1
+1796460349744,27,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-2,text,true,,2522,282,100,100,http://127.0.0.1:8003/query,27,0,1
+1796460349923,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-97,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,11,0,0
+1796460350125,14,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-98,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,14,0,0
+1796460350125,16,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-49,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,16,0,1
+1796460350323,10,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-99,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,10,0,0
+1796460350523,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-25,text,true,,573,153,100,100,http://127.0.0.1:8003/metrics,11,0,1
+1796460350522,12,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-100,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,12,0,1
+1796460350523,24,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-50,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,24,0,1
+1796460350724,16,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-51,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,16,0,1
+1796460350923,12,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-26,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,12,0,0
+1796460350926,13,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-13,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,13,0,1
+1796460350923,18,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-52,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,18,0,1
+1796460351123,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-53,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,15,0,1
+1796460351323,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-27,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,11,0,0
+1796460351325,14,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-54,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,14,0,1
+1796460351522,16,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-55,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,16,0,1
+1796460351728,12,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-3,text,true,,2490,282,100,100,http://127.0.0.1:8003/query,11,0,0
+1796460351723,25,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-56,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,24,0,1
+1796460351723,25,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-14,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,25,0,1
+1796460351726,23,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-28,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,23,0,2
+1796460351724,25,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-7,text,true,,573,153,100,100,http://127.0.0.1:8003/metrics,25,0,1
+1796460351924,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-57,text,true,,2520,283,100,100,http://127.0.0.1:8003/query,15,0,1
+1796460352123,12,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-29,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,12,0,1
+1796460352123,17,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-58,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,17,0,1
+1796460352323,10,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-59,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,10,0,0
+1796460352524,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-30,text,true,,573,153,100,100,http://127.0.0.1:8003/metrics,10,0,1
+1796460352523,16,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-15,text,true,,2521,283,100,100,http://127.0.0.1:8003/query,15,0,1
+1796460352525,23,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-60,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,23,0,1
+1796460352723,14,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-61,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,14,0,1
+1796460352924,11,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-62,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,11,0,1
+1796460352925,10,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-31,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,10,0,1
+1796460353125,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-63,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,15,0,1
+1796460353325,14,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-4,text,true,,2490,282,100,100,http://127.0.0.1:8003/query,14,0,1
+1796460353324,20,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-8,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,20,0,1
+1796460353323,22,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-64,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,21,0,3
+1796460353323,27,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-32,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,27,0,1
+1796460353323,33,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-16,text,true,,2521,283,100,100,http://127.0.0.1:8003/query,32,0,1
+1796460353523,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-65,text,true,,2521,283,100,100,http://127.0.0.1:8003/query,15,0,0
+1796460353724,15,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-33,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,15,0,1
+1796460353724,18,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-66,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,17,0,1
+1796460353925,11,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-67,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,10,0,1
+1796460354123,13,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-17,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,13,0,0
+1796460354124,16,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-34,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,16,0,1
+1796460354122,20,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-68,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,20,0,1
+1796460354324,11,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-69,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,10,0,0
+1796460354523,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-35,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,11,0,1
+1796460354523,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-70,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,15,0,0
+1796460354723,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-71,text,true,,2521,283,100,100,http://127.0.0.1:8003/query,15,0,0
+1796460354923,16,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-9,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,16,0,1
+1796460354923,17,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-36,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,17,0,1
+1796460354928,21,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-72,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,21,0,0
+1796460354923,31,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-18,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,30,0,1
+1796460355124,16,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-73,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,16,0,1
+1796460355324,10,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-37,text,true,,573,153,100,100,http://127.0.0.1:8003/metrics,10,0,0
+1796460355323,11,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-74,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,11,0,1
+1796460355525,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-75,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,15,0,1
+1796460355724,16,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-76,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,16,0,1
+1796460355724,23,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-38,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,23,0,0
+1796460355723,27,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-19,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,27,0,1
+1796460355925,16,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-77,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,16,0,1
+1796460356122,12,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-39,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,12,0,1
+1796460356125,23,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-78,text,true,,2520,283,100,100,http://127.0.0.1:8003/query,23,0,0
+1796460356323,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-79,text,true,,2521,283,100,100,http://127.0.0.1:8003/query,14,0,1
+1796460356522,17,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-10,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,17,0,1
+1796460356521,20,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-20,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,20,0,1
+1796460356525,18,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-5,text,true,,2522,282,100,100,http://127.0.0.1:8003/query,18,0,0
+1796460356523,34,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-40,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,34,0,0
+1796460356522,38,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-80,text,true,,2521,283,100,100,http://127.0.0.1:8003/query,38,0,1
+1796460356721,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-81,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,15,0,0
+1796460356922,16,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-41,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,16,0,1
+1796460356922,18,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-82,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,18,0,1
+1796460357122,13,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-83,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,13,0,0
+1796460357322,14,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-42,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,14,0,0
+1796460357323,13,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-21,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,13,0,2
+1796460357323,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-84,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,15,0,0
+1796460357522,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-85,text,true,,2521,283,100,100,http://127.0.0.1:8003/query,15,0,0
+1796460357722,13,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-86,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,13,0,1
+1796460357722,15,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-43,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,15,0,1
+1796460357922,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-87,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,15,0,1
+1796460358122,18,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-44,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,17,0,1
+1796460358122,19,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-88,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,18,0,1
+1796460358123,27,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-22,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,27,0,1
+1796460358126,24,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-11,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,24,0,1
+1796460358322,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-89,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,15,0,1
+1796460358522,15,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-45,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,15,0,0
+1796460358522,17,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-90,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,17,0,0
+1796460358723,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-91,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,14,0,1
+1796460358922,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-46,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,11,0,0
+1796460358923,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-92,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,14,0,1
+1796460358922,19,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-23,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,19,0,1
+1796460359122,16,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-93,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,16,0,0
+1796460359323,12,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-47,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,12,0,1
+1796460359325,16,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-94,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,15,0,1
+1796460359523,19,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-95,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,18,0,1
+1796460359725,45,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-12,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,45,0,0
+1796460359722,59,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-48,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,59,0,1
+1796460359725,60,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-24,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,60,0,0
+1796460359746,53,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-1,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,53,0,1
+1796460359744,56,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-2,text,true,,573,153,100,100,http://127.0.0.1:8003/metrics,54,0,5
+1796460359725,75,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-6,text,true,,2491,282,100,100,http://127.0.0.1:8003/query,75,0,0
+1796460359722,85,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-96,text,true,,2523,283,100,100,http://127.0.0.1:8003/query,85,0,2
+1796460359922,18,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-97,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,18,0,3
+1796460360127,40,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-49,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,40,0,0
+1796460360124,48,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-98,text,true,,2521,283,100,100,http://127.0.0.1:8003/query,48,0,1
+1796460360322,19,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-99,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,19,0,3
+1796460360521,18,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-100,text,true,,2521,284,100,100,http://127.0.0.1:8003/query,18,0,1
+1796460360523,17,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-50,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,17,0,0
+1796460360521,19,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-25,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,19,0,1
+1796460360723,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-51,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,11,0,1
+1796460360922,22,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-26,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,22,0,1
+1796460360922,23,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-52,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,23,0,1
+1796460360925,27,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-13,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,27,0,2
+1796460361122,13,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-53,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,13,0,1
+1796460361322,12,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-27,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,11,0,1
+1796460361324,19,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-54,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,19,0,1
+1796460361521,12,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-55,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,12,0,0
+1796460361722,21,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-56,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,21,0,0
+1796460361722,22,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-14,text,true,,573,153,100,100,http://127.0.0.1:8003/metrics,22,0,1
+1796460361723,22,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-7,text,true,,2490,282,100,100,http://127.0.0.1:8003/query,22,0,1
+1796460361729,17,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-3,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,17,0,0
+1796460361722,26,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-28,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,26,0,1
+1796460361923,10,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-57,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,10,0,0
+1796460362122,13,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-29,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,13,0,1
+1796460362122,17,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-58,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,17,0,1
+1796460362322,12,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-59,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,12,0,0
+1796460362525,17,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-30,text,true,,2521,283,100,100,http://127.0.0.1:8003/query,17,0,1
+1796460362523,21,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-60,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,21,0,0
+1796460362522,23,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-15,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,23,0,1
+1796460362722,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-61,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,10,0,1
+1796460362923,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-62,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,11,0,1
+1796460362923,18,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-31,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,18,0,1
+1796460363124,10,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-63,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,10,0,1
+1796460363322,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-32,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,15,0,0
+1796460363322,16,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-64,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,16,0,1
+1796460363322,17,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-16,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,17,0,1
+1796460363324,17,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-8,text,true,,2490,282,100,100,http://127.0.0.1:8003/query,17,0,1
+1796460363328,18,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-4,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,18,0,0
+1796460363522,10,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-65,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,10,0,0
+1796460363723,13,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-33,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,13,0,1
+1796460363723,16,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-66,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,16,0,1
+1796460363924,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-67,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,11,0,1
+1796460364121,12,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-68,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,12,0,0
+1796460364122,16,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-17,text,true,,573,153,100,100,http://127.0.0.1:8003/metrics,16,0,1
+1796460364123,17,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-34,text,true,,2521,283,100,100,http://127.0.0.1:8003/query,17,0,0
+1796460364323,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-69,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,11,0,1
+1796460364522,18,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-70,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,17,0,0
+1796460364522,19,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-35,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,19,0,0
+1796460364722,12,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-71,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,12,0,1
+1796460364922,12,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-36,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,12,0,0
+1796460364922,17,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-9,text,true,,2522,282,100,100,http://127.0.0.1:8003/query,16,0,0
+1796460364922,24,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-18,text,true,,573,153,100,100,http://127.0.0.1:8003/metrics,24,0,1
+1796460364925,21,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-72,text,true,,573,153,100,100,http://127.0.0.1:8003/metrics,21,0,1
+1796460365124,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-73,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,10,0,0
+1796460365323,12,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-37,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,12,0,0
+1796460365322,14,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-74,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,14,0,0
+1796460365523,10,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-75,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,10,0,0
+1796460365723,16,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-76,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,16,0,0
+1796460365723,16,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-38,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,16,0,1
+1796460365722,21,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-19,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,21,0,1
+1796460365925,10,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-77,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,10,0,1
+1796460366125,15,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-78,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,15,0,1
+1796460366122,18,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-39,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,18,0,0
+1796460366323,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-79,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,11,0,1
+1796460366522,16,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-80,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,16,0,0
+1796460366524,15,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-5,text,true,,573,153,100,100,http://127.0.0.1:8003/metrics,15,0,0
+1796460366523,19,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-40,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,19,0,2
+1796460366521,22,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-20,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,22,0,1
+1796460366522,26,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-10,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,26,0,0
+1796460366721,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-81,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,11,0,0
+1796460366922,10,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-82,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,10,0,0
+1796460366922,14,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-41,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,14,0,0
+1796460367122,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-83,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,10,0,0
+1796460367322,12,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-42,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,12,0,1
+1796460367323,14,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-21,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,13,0,1
+1796460367323,14,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-84,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,14,0,2
+1796460367522,10,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-85,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,10,0,1
+1796460367722,21,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-86,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,21,0,0
+1796460367722,25,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-43,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,24,0,1
+1796460367922,10,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-87,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,10,0,0
+1796460368122,13,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-44,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,13,0,1
+1796460368122,19,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-88,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,19,0,1
+1796460368126,16,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-11,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,16,0,1
+1796460368123,23,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-22,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,23,0,0
+1796460368322,10,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-89,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,10,0,0
+1796460368522,16,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-45,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,16,0,1
+1796460368522,22,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-90,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,22,0,1
+1796460368723,10,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-91,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,10,0,1
+1796460368923,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-92,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,11,0,1
+1796460368922,12,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-46,text,true,,2489,283,100,100,http://127.0.0.1:8003/query,12,0,0
+1796460368922,14,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-23,text,true,,573,153,100,100,http://127.0.0.1:8003/metrics,14,0,1
+1796460369122,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-93,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,11,0,1
+1796460369323,11,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-47,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,11,0,0
+1796460369325,10,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-94,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,10,0,1
+1796460369524,12,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-95,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,12,0,0
+1796460369726,14,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-12,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,13,0,0
+1796460369724,16,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-24,text,true,,573,153,100,100,http://127.0.0.1:8003/metrics,16,0,1
+1796460369722,30,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-6,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,30,0,1
+1796460369722,31,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-96,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,31,0,1
+1796460369722,36,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-48,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,35,0,1
+1796460369741,17,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-2,text,true,,2490,282,100,100,http://127.0.0.1:8003/query,17,0,1
+1796460369741,18,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-1,text,true,,2522,282,100,100,http://127.0.0.1:8003/query,17,0,1
+1796460369922,13,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-97,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,12,0,1
+1796460370124,12,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-98,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,12,0,1
+1796460370124,20,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-49,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,20,0,1
+1796460370322,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-99,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,11,0,1
+1796460370522,13,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-25,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,13,0,1
+1796460370524,12,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-50,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,12,0,0
+1796460370521,17,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-100,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,17,0,1
+1796460370723,14,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-51,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,14,0,0
+1796460370922,12,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-26,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,12,0,0
+1796460370925,25,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-13,text,true,,2521,283,100,100,http://127.0.0.1:8003/query,24,0,1
+1796460370922,30,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-52,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,30,0,1
+1796460371122,11,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-53,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,10,0,0
+1796460371322,12,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-27,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,12,0,1
+1796460371324,22,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-54,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,22,0,0
+1796460371521,11,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-55,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,10,0,1
+1796460371722,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-56,text,true,,2489,283,100,100,http://127.0.0.1:8003/query,15,0,1
+1796460371725,16,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-7,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,16,0,0
+1796460371722,19,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-14,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,19,0,0
+1796460371724,24,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-28,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,24,0,0
+1796460371727,22,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-3,text,true,,2489,282,100,100,http://127.0.0.1:8003/query,22,0,1
+1796460371924,14,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-57,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,14,0,0
+1796460372122,13,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-29,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,13,0,1
+1796460372122,16,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-58,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,16,0,1
+1796460372322,14,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-59,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,14,0,1
+1796460372523,22,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-30,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,22,0,0
+1796460372523,33,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-15,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,33,0,0
+1796460372523,36,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-60,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,36,0,1
+1796460372723,10,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-61,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,10,0,0
+1796460372924,12,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-62,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,12,0,1
+1796460372924,14,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-31,text,true,,573,153,100,100,http://127.0.0.1:8003/metrics,13,0,1
+1796460373124,16,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-63,text,true,,2521,283,100,100,http://127.0.0.1:8003/query,16,0,1
+1796460373325,20,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-4,text,true,,2490,282,100,100,http://127.0.0.1:8003/query,20,0,1
+1796460373322,31,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-16,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,31,0,1
+1796460373322,31,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-32,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,31,0,2
+1796460373324,30,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-8,text,true,,573,153,100,100,http://127.0.0.1:8003/metrics,30,0,1
+1796460373322,35,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-64,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,35,0,1
+1796460373522,12,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-65,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,12,0,1
+1796460373723,16,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-33,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,16,0,1
+1796460373723,19,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-66,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,19,0,1
+1796460373924,10,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-67,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,10,0,1
+1796460374121,14,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-68,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,13,0,1
+1796460374122,24,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-17,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,23,0,0
+1796460374123,24,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-34,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,23,0,0
+1796460374323,10,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-69,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,10,0,1
+1796460374522,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-35,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,11,0,1
+1796460374522,12,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-70,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,12,0,1
+1796460374722,37,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-71,text,true,,2520,283,100,100,http://127.0.0.1:8003/query,37,0,1
+1796460374922,13,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-18,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,13,0,1
+1796460374922,14,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-9,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,14,0,1
+1796460374922,17,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-36,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,17,0,1
+1796460374927,25,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-72,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,25,0,1
+1796460375123,11,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-73,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,11,0,1
+1796460375322,10,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-74,text,true,,2489,283,100,100,http://127.0.0.1:8003/query,10,0,0
+1796460375322,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-37,text,true,,573,153,100,100,http://127.0.0.1:8003/metrics,11,0,1
+1796460375523,10,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-75,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,10,0,0
+1796460375723,16,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-76,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,16,0,1
+1796460375723,26,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-38,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,25,0,1
+1796460375722,30,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-19,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,30,0,1
+1796460375924,11,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-77,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,11,0,1
+1796460376122,12,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-39,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,12,0,0
+1796460376125,18,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-78,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,18,0,0
+1796460376323,14,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-79,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,14,0,0
+1796460376522,15,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-10,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,15,0,0
+1796460376522,18,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-80,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,18,0,0
+1796460376521,24,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-20,text,true,,2489,283,100,100,http://127.0.0.1:8003/query,24,0,0
+1796460376523,24,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-5,text,true,,2490,282,100,100,http://127.0.0.1:8003/query,24,0,1
+1796460376523,30,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-40,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,30,0,0
+1796460376721,11,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-81,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,11,0,1
+1796460376922,12,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-41,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,12,0,0
+1796460376922,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-82,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,15,0,0
+1796460377122,12,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-83,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,12,0,1
+1796460377323,11,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-84,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,11,0,1
+1796460377322,22,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-42,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,22,0,0
+1796460377323,27,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-21,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,27,0,1
+1796460377522,11,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-85,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,11,0,0
+1796460377722,10,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-43,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,10,0,1
+1796460377722,10,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-86,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,10,0,0
+1796460377922,14,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-87,text,true,,2521,283,100,100,http://127.0.0.1:8003/query,14,0,1
+1796460378122,18,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-44,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,18,0,1
+1796460378123,19,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-22,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,19,0,1
+1796460378122,21,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-88,text,true,,2521,283,100,100,http://127.0.0.1:8003/query,21,0,1
+1796460378127,23,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-11,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,23,0,0
+1796460378322,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-89,text,true,,2521,283,100,100,http://127.0.0.1:8003/query,14,0,1
+1796460378522,16,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-45,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,16,0,0
+1796460378522,19,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-90,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,19,0,0
+1796460378723,11,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-91,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,11,0,1
+1796460378922,12,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-23,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,12,0,1
+1796460378922,24,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-46,text,true,,570,153,100,100,http://127.0.0.1:8003/metrics,24,0,1
+1796460378923,27,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-92,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,27,0,0
+1796460379122,11,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-93,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,10,0,1
+1796460379323,10,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-47,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,10,0,0
+1796460379325,10,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-94,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,9,0,0
+1796460379523,12,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-95,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,12,0,1
+1796460379724,13,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-24,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,13,0,0
+1796460379723,20,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-6,text,true,,2522,282,100,100,http://127.0.0.1:8003/query,20,0,1
+1796460379725,21,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-12,text,true,,573,153,100,100,http://127.0.0.1:8003/metrics,21,0,2
+1796460379722,28,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-96,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,28,0,0
+1796460379722,29,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-48,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,29,0,1
+1796460379741,14,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-2,text,true,,573,153,100,100,http://127.0.0.1:8003/metrics,14,0,0
+1796460379742,18,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-1,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,17,0,0
+1796460379922,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-97,text,true,,2521,283,100,100,http://127.0.0.1:8003/query,15,0,1
+1796460380124,15,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-49,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,15,0,0
+1796460380124,17,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-98,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,17,0,0
+1796460380322,14,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-99,text,true,,2522,283,100,100,http://127.0.0.1:8003/query,14,0,0
+1796460380521,12,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-100,text,true,,2490,284,100,100,http://127.0.0.1:8003/query,12,0,0
+1796460380523,13,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-50,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,13,0,1
+1796460380522,20,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-25,text,true,,2490,283,100,100,http://127.0.0.1:8003/query,20,0,1
+1796460380723,12,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-51,text,true,,571,153,100,100,http://127.0.0.1:8003/metrics,12,0,0
+1796460380923,12,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-26,text,true,,2490,283,99,99,http://127.0.0.1:8003/query,12,0,1
+1796460380923,14,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-52,text,true,,570,153,98,98,http://127.0.0.1:8003/metrics,14,0,1
+1796460380926,13,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-13,text,true,,571,153,97,97,http://127.0.0.1:8003/metrics,13,0,1
+1796460381123,10,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-53,text,true,,571,153,97,97,http://127.0.0.1:8003/metrics,10,0,1
+1796460381323,12,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-27,text,true,,2490,283,96,96,http://127.0.0.1:8003/query,12,0,1
+1796460381325,18,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-54,text,true,,571,153,95,95,http://127.0.0.1:8003/metrics,18,0,0
+1796460381522,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-55,text,true,,570,153,94,94,http://127.0.0.1:8003/metrics,11,0,1
+1796460381723,15,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-14,text,true,,570,153,93,93,http://127.0.0.1:8003/metrics,15,0,0
+1796460381728,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-3,text,true,,571,153,92,92,http://127.0.0.1:8003/metrics,11,0,1
+1796460381724,26,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-7,text,true,,2490,282,91,91,http://127.0.0.1:8003/query,26,0,0
+1796460381724,26,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-28,text,true,,2490,283,91,91,http://127.0.0.1:8003/query,26,0,1
+1796460381722,28,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-56,text,true,,571,153,91,91,http://127.0.0.1:8003/metrics,28,0,1
+1796460381924,10,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-57,text,true,,571,153,88,88,http://127.0.0.1:8003/metrics,10,0,0
+1796460382123,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-58,text,true,,573,153,87,87,http://127.0.0.1:8003/metrics,11,0,1
+1796460382123,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-29,text,true,,2522,283,86,86,http://127.0.0.1:8003/query,15,0,0
+1796460382323,10,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-59,text,true,,571,153,85,85,http://127.0.0.1:8003/metrics,10,0,1
+1796460382523,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-15,text,true,,570,153,84,84,http://127.0.0.1:8003/metrics,11,0,0
+1796460382524,19,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-30,text,true,,2522,283,83,83,http://127.0.0.1:8003/query,18,0,0
+1796460382524,20,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-60,text,true,,570,153,82,82,http://127.0.0.1:8003/metrics,19,0,0
+1796460382723,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-61,text,true,,571,153,81,81,http://127.0.0.1:8003/metrics,11,0,1
+1796460382925,19,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-31,text,true,,2490,283,80,80,http://127.0.0.1:8003/query,19,0,0
+1796460382924,20,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-62,text,true,,571,153,80,80,http://127.0.0.1:8003/metrics,20,0,1
+1796460383125,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-63,text,true,,571,153,78,78,http://127.0.0.1:8003/metrics,10,0,1
+1796460383325,15,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-4,text,true,,573,153,77,77,http://127.0.0.1:8003/metrics,15,0,2
+1796460383323,17,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-32,text,true,,2522,283,77,77,http://127.0.0.1:8003/query,17,0,0
+1796460383323,18,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-16,text,true,,571,153,76,76,http://127.0.0.1:8003/metrics,18,0,1
+1796460383323,21,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-64,text,true,,571,153,74,74,http://127.0.0.1:8003/metrics,21,0,0
+1796460383324,26,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-8,text,true,,2490,282,73,73,http://127.0.0.1:8003/query,26,0,1
+1796460383523,10,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-65,text,true,,570,153,73,73,http://127.0.0.1:8003/metrics,10,0,0
+1796460383724,10,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-66,text,true,,570,153,72,72,http://127.0.0.1:8003/metrics,10,0,0
+1796460383724,10,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-33,text,true,,2490,283,72,72,http://127.0.0.1:8003/query,10,0,1
+1796460383925,9,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-67,text,true,,571,153,70,70,http://127.0.0.1:8003/metrics,9,0,0
+1796460384123,21,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-17,text,true,,571,153,69,69,http://127.0.0.1:8003/metrics,21,0,1
+1796460384122,22,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-68,text,true,,571,153,69,69,http://127.0.0.1:8003/metrics,22,0,1
+1796460384124,34,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-34,text,true,,2522,283,67,67,http://127.0.0.1:8003/query,34,0,0
+1796460384324,10,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-69,text,true,,571,153,66,66,http://127.0.0.1:8003/metrics,10,0,1
+1796460384523,13,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-70,text,true,,571,153,65,65,http://127.0.0.1:8003/metrics,12,0,0
+1796460384523,16,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-35,text,true,,2522,283,64,64,http://127.0.0.1:8003/query,16,0,0
+1796460384723,13,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-71,text,true,,571,153,63,63,http://127.0.0.1:8003/metrics,12,0,0
+1796460384923,13,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-9,text,true,,2490,282,62,62,http://127.0.0.1:8003/query,13,0,0
+1796460384923,14,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-18,text,true,,568,153,61,61,http://127.0.0.1:8003/metrics,14,0,0
+1796460384923,18,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-36,text,true,,2490,283,60,60,http://127.0.0.1:8003/query,18,0,0
+1796460384926,20,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-72,text,true,,571,153,59,59,http://127.0.0.1:8003/metrics,20,0,0
+1796460385124,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-73,text,true,,571,153,58,58,http://127.0.0.1:8003/metrics,11,0,1
+1796460385323,13,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-74,text,true,,571,153,57,57,http://127.0.0.1:8003/metrics,13,0,1
+1796460385324,23,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-37,text,true,,2521,283,56,56,http://127.0.0.1:8003/query,23,0,2
+1796460385524,13,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-75,text,true,,571,153,55,55,http://127.0.0.1:8003/metrics,13,0,1
+1796460385725,12,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-76,text,true,,573,153,54,54,http://127.0.0.1:8003/metrics,12,0,1
+1796460385723,21,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-19,text,true,,571,153,53,53,http://127.0.0.1:8003/metrics,20,0,1
+1796460385725,24,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-38,text,true,,2522,283,52,52,http://127.0.0.1:8003/query,24,0,1
+1796460385926,10,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-77,text,true,,571,153,51,51,http://127.0.0.1:8003/metrics,10,0,0
+1796460386125,21,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-78,text,true,,571,153,50,50,http://127.0.0.1:8003/metrics,21,0,1
+1796460386124,25,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-39,text,true,,2522,283,49,49,http://127.0.0.1:8003/query,25,0,1
+1796460386324,10,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-79,text,true,,571,153,48,48,http://127.0.0.1:8003/metrics,10,0,0
+1796460386526,15,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-5,text,true,,571,153,47,47,http://127.0.0.1:8003/metrics,15,0,0
+1796460386524,18,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-40,text,true,,2522,283,47,47,http://127.0.0.1:8003/query,18,0,0
+1796460386523,28,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-10,text,true,,2490,283,45,45,http://127.0.0.1:8003/query,28,0,0
+1796460386522,33,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-20,text,true,,568,153,44,44,http://127.0.0.1:8003/metrics,33,0,1
+1796460386523,43,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-80,text,true,,568,153,43,43,http://127.0.0.1:8003/metrics,42,0,0
+1796460386722,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-81,text,true,,568,153,42,42,http://127.0.0.1:8003/metrics,11,0,1
+1796460386923,11,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-41,text,true,,2490,283,41,41,http://127.0.0.1:8003/query,10,0,0
+1796460386923,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-82,text,true,,571,153,41,41,http://127.0.0.1:8003/metrics,11,0,0
+1796460387123,14,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-83,text,true,,571,153,39,39,http://127.0.0.1:8003/metrics,13,0,1
+1796460387324,12,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-84,text,true,,571,153,38,38,http://127.0.0.1:8003/metrics,12,0,1
+1796460387322,14,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-42,text,true,,2490,283,38,38,http://127.0.0.1:8003/query,14,0,1
+1796460387323,22,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-21,text,true,,571,153,36,36,http://127.0.0.1:8003/metrics,22,0,1
+1796460387523,10,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-85,text,true,,568,153,35,35,http://127.0.0.1:8003/metrics,10,0,0
+1796460387723,13,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-86,text,true,,571,153,34,34,http://127.0.0.1:8003/metrics,13,0,1
+1796460387723,17,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-43,text,true,,2522,283,33,33,http://127.0.0.1:8003/query,17,0,1
+1796460387923,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-87,text,true,,571,153,32,32,http://127.0.0.1:8003/metrics,11,0,0
+1796460388123,16,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-88,text,true,,571,153,31,31,http://127.0.0.1:8003/metrics,16,0,1
+1796460388127,21,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-11,text,true,,2490,283,30,30,http://127.0.0.1:8003/query,21,0,1
+1796460388124,28,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-22,text,true,,568,153,29,29,http://127.0.0.1:8003/metrics,28,0,0
+1796460388123,33,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-44,text,true,,2521,283,28,28,http://127.0.0.1:8003/query,33,0,1
+1796460388323,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-89,text,true,,568,153,27,27,http://127.0.0.1:8003/metrics,10,0,1
+1796460388523,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-90,text,true,,568,153,26,26,http://127.0.0.1:8003/metrics,10,0,1
+1796460388523,11,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-45,text,true,,2489,283,26,26,http://127.0.0.1:8003/query,11,0,1
+1796460388723,13,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-91,text,true,,571,153,24,24,http://127.0.0.1:8003/metrics,13,0,1
+1796460388923,15,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-23,text,true,,568,153,23,23,http://127.0.0.1:8003/metrics,15,0,0
+1796460388923,17,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-46,text,true,,2522,283,22,22,http://127.0.0.1:8003/query,17,0,1
+1796460388924,16,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-92,text,true,,571,153,22,22,http://127.0.0.1:8003/metrics,16,0,0
+1796460389123,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-93,text,true,,571,153,20,20,http://127.0.0.1:8003/metrics,11,0,1
+1796460389326,10,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-94,text,true,,571,153,19,19,http://127.0.0.1:8003/metrics,10,0,1
+1796460389324,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-47,text,true,,2522,283,18,18,http://127.0.0.1:8003/query,15,0,0
+1796460389524,13,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-95,text,true,,571,153,17,17,http://127.0.0.1:8003/metrics,13,0,0
+1796460389723,15,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-48,text,true,,2489,283,16,16,http://127.0.0.1:8003/query,15,0,0
+1796460389726,14,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-12,text,true,,2490,283,15,15,http://127.0.0.1:8003/query,14,0,0
+1796460389723,18,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-96,text,true,,571,153,14,14,http://127.0.0.1:8003/metrics,18,0,0
+1796460389723,18,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-6,text,true,,571,153,14,14,http://127.0.0.1:8003/metrics,18,0,1
+1796460389725,27,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-24,text,true,,573,153,12,12,http://127.0.0.1:8003/metrics,27,0,1
+1796460389741,18,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-2,text,true,,2490,282,11,11,http://127.0.0.1:8003/query,18,0,1
+1796460389742,29,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-1,text,true,,2522,282,10,10,http://127.0.0.1:8003/query,29,0,1
+1796460389923,12,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-97,text,true,,568,153,9,9,http://127.0.0.1:8003/metrics,12,0,1
+1796460390125,10,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-49,text,true,,2490,283,8,8,http://127.0.0.1:8003/query,10,0,0
+1796460390125,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-98,text,true,,568,153,8,8,http://127.0.0.1:8003/metrics,11,0,0
+1796460390323,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-99,text,true,,571,153,6,6,http://127.0.0.1:8003/metrics,11,0,0
+1796460390523,14,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-25,text,true,,568,153,5,5,http://127.0.0.1:8003/metrics,13,0,0
+1796460390522,15,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-100,text,true,,571,153,5,5,http://127.0.0.1:8003/metrics,15,0,1
+1796460390524,19,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-50,text,true,,2521,283,3,3,http://127.0.0.1:8003/query,19,0,1
+1796460390624,11,GET /metrics (SRE/cache/RU watch),200,OK,Sustained throughput + endurance 1-8,text,true,,571,153,2,2,http://127.0.0.1:8003/metrics,11,0,0
+1796460390626,11,POST /query (multi-hop),200,OK,Sustained throughput + endurance 1-13,text,true,,2490,283,1,1,http://127.0.0.1:8003/query,11,0,1
